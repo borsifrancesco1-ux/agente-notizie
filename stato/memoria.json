@@ -1,26 +1,5 @@
 {
  "valutate": {
-  "dfe593a5fa3cd342": "2026-11-15T07:00:54+00:00",
-  "5568544a9aa15bab": "2026-11-15T07:00:54+00:00",
-  "bc8938613d38b820": "2026-11-15T07:00:54+00:00",
-  "ec29d5f70206603e": "2026-11-15T07:00:54+00:00",
-  "22e5cf4c5fcd487a": "2026-11-15T07:00:54+00:00",
-  "fe03735fca75b4cb": "2026-11-15T07:00:54+00:00",
-  "65c5e71a9d483682": "2026-11-15T07:00:54+00:00",
-  "35c52d9ea33f616a": "2026-11-15T07:00:54+00:00",
-  "f71c32ec903690b2": "2026-11-15T07:00:54+00:00",
-  "a7a847b23728b4ee": "2026-11-15T07:00:54+00:00",
-  "3cda5f237cb818fe": "2026-11-15T07:00:54+00:00",
-  "64b442aaaa9a406d": "2026-11-15T07:00:54+00:00",
-  "49972df40bbfd3f5": "2026-11-15T07:00:54+00:00",
-  "7b425eec4e99e7b0": "2026-11-15T07:00:54+00:00",
-  "685e65fa2c4dae4c": "2026-11-15T07:00:54+00:00",
-  "e948c736935f7e10": "2026-11-15T07:00:54+00:00",
-  "1415161deb92a6f0": "2026-11-15T07:00:54+00:00",
-  "56892c5a08541d9c": "2026-11-15T07:00:54+00:00",
-  "66ca0349af9c37e6": "2026-11-15T07:00:54+00:00",
-  "12406481f24d3063": "2026-11-15T07:00:54+00:00",
-  "5cb3778fc4c0d7b2": "2026-11-15T07:00:54+00:00",
   "70a49b44b1e98a5e": "2026-11-15T09:01:09+00:00",
   "58d502e7f41002cb": "2026-11-15T09:01:09+00:00",
   "47ac6c59bda58b5a": "2026-11-15T09:01:09+00:00",
@@ -14649,7 +14628,29 @@
   "0503d29ca966ddab": "2026-11-29T06:32:16+00:00",
   "78ee50aa626bf4be": "2026-11-29T06:32:16+00:00",
   "00953f6b6deb8416": "2026-11-29T06:32:16+00:00",
-  "8f0c5bd4eb198928": "2026-11-29T06:32:16+00:00"
+  "8f0c5bd4eb198928": "2026-11-29T06:32:16+00:00",
+  "cd1ed62552b2c9eb": "2026-11-29T07:03:13+00:00",
+  "fa13264356db56ae": "2026-11-29T07:03:13+00:00",
+  "4ac79fe632334b4b": "2026-11-29T07:03:13+00:00",
+  "8acafbe4f40501ab": "2026-11-29T07:03:13+00:00",
+  "4a5dec1b06966d25": "2026-11-29T07:03:13+00:00",
+  "62d31c8933423d93": "2026-11-29T07:03:13+00:00",
+  "e9e88b116cdb4c1a": "2026-11-29T07:03:13+00:00",
+  "ed317f7fbcfcd59e": "2026-11-29T07:03:13+00:00",
+  "cc7320d0ae1b235c": "2026-11-29T07:03:13+00:00",
+  "4d19051456390148": "2026-11-29T07:03:13+00:00",
+  "2537ab6010a5afa2": "2026-11-29T07:03:13+00:00",
+  "953b6e7a5038a65e": "2026-11-29T07:03:13+00:00",
+  "43614c302e4127a9": "2026-11-29T07:03:13+00:00",
+  "32c4eff5e7d7ace2": "2026-11-29T07:03:13+00:00",
+  "a920f5bffd2cba5c": "2026-11-29T07:03:13+00:00",
+  "08b49d9248ec5264": "2026-11-29T07:03:13+00:00",
+  "7671bf2e125e078f": "2026-11-29T07:03:13+00:00",
+  "a31ce7c382ce289f": "2026-11-29T07:03:13+00:00",
+  "51add0c3556fa97c": "2026-11-29T07:03:13+00:00",
+  "04b098f8d1839641": "2026-11-29T07:03:13+00:00",
+  "bcc73032dd0b16de": "2026-11-29T07:03:13+00:00",
+  "fd9a98be7b651223": "2026-11-29T07:03:13+00:00"
  },
  "inviate": [
   {
@@ -15364,54 +15365,6 @@
    "voti": {
     "a8dfe03fd20a": 1
    }
-  },
-  {
-   "id": "64b442aaaa9a406d",
-   "titolo": "Iran claims fresh strike on U.S. base as Hormuz shipping crisis deepens",
-   "tema": "Geopolitica e commercio internazionale",
-   "reparti": [
-    "Geopolitica",
-    "Risk management"
-   ],
-   "impronta": [
-    "base",
-    "claims",
-    "crisis",
-    "deepens",
-    "fresh",
-    "hormuz",
-    "iran",
-    "shipping",
-    "strike"
-   ],
-   "link": "https://www.investing.com/news/economy-news/iran-claims-fresh-strike-on-us-base-as-hormuz-shipping-crisis-deepens-5027672",
-   "quando": "2026-11-15T07:00:54+00:00",
-   "messaggio": 1283,
-   "riassunto": "L'Iran ha rivendicato un nuovo attacco contro una base militare statunitense mentre si aggrava la crisi delle spedizioni commerciali nello Stretto di Hormuz. L'evento intensifica le tensioni geopolitiche nell'area mediorientale e minaccia i flussi energetici globali. Gli operatori monitorano attenta"
-  },
-  {
-   "id": "5cb3778fc4c0d7b2",
-   "titolo": "EUR/USD Forecast: French Debt Risks and ECB Rate Outlook",
-   "tema": "Cambi e costo della copertura",
-   "reparti": [
-    "Copertura",
-    "Macroeconomia"
-   ],
-   "impronta": [
-    "debt",
-    "ecb",
-    "eur",
-    "forecast",
-    "french",
-    "outlook",
-    "rate",
-    "risks",
-    "usd"
-   ],
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQTngzSDlndHVLb0xySWV5dkE4YTJZU1UyYnd2RlRiZXJuVWVfbHgyYnpaRDhHdlV4RlFPTjNMSm5CdjJmbXRwZzFRZHNqZm9QTG5ocGltd1JlaXlmN2haOEsxU1l5cFRHdkFMVXIxT1c3RHR3Mmk3V0NlalN4bEVNVnZfX1k2YmVJMDV5dU9LYzlQWElWSEF2ZTNR?oc=5",
-   "quando": "2026-11-15T07:00:55+00:00",
-   "messaggio": 1284,
-   "riassunto": "Un'analisi recente esamina le prospettive del cambio EUR/USD alla luce dei rischi legati al debito sovrano francese e delle future mosse sui tassi da parte della Banca Centrale Europea. Il differenziale di politica monetaria e le tensioni fiscali europee continuano a condizionare la stabilità della "
   },
   {
    "id": "a66438d53c885adf",
@@ -24099,6 +24052,55 @@
    "link": "https://www.investing.com/news/company-news/samsung-electronics-plans-to-unveil-first-humanoid-robot-in-january--reuters-5054485",
    "quando": "2026-11-29T06:32:21+00:00",
    "riassunto": "Samsung Electronics ha annunciato l'intenzione di svelare il suo primo robot umanoide nel mese di gennaio, segnando un passo cruciale nella strategia di diversificazione tecnologica del colosso sudcoreano. La mossa inserisce l'azienda nel competitivo mercato della robotica avanzata e dell'intelligen"
+  },
+  {
+   "id": "08b49d9248ec5264",
+   "titolo": "OPEC+ To Review Global Oil Market And Production Strategy For 2027",
+   "tema": "Energia e materie prime",
+   "reparti": [
+    "Macroeconomia",
+    "Geopolitica",
+    "Risk management"
+   ],
+   "impronta": [
+    "2027",
+    "global",
+    "market",
+    "oil",
+    "opec",
+    "production",
+    "review",
+    "strategy"
+   ],
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOV0NFcFlTakJ0czBmancyUFZQeDJHdnh2cjVpVGN4MkE2Mi1RTkZWNHNNbm5kOFNvT3paT2drbENta041VklDeXpzblFoTnczVWFZai1KWkh2Yk1lR3dXbHphMFZINENPeWJzRlBjT0txRzk2YXN6LUh2c3VkR3hSRkZpZjViZU9PRE5xdS1na29ycE1fVmdvZzBnVQ?oc=5",
+   "quando": "2026-11-29T07:03:14+00:00",
+   "messaggio": 1633,
+   "riassunto": "I ministri dell'OPEC+ sono riuniti per riesaminare il mercato petrolifero globale e definire la strategia di produzione per il 2027. Nel frattempo, l'Iraq ha avanzato la richiesta di ottenere una quota di produzione di petrolio più elevata. Le decisioni arrivano in un contesto di tensioni geopolitic"
+  },
+  {
+   "id": "4ac79fe632334b4b",
+   "titolo": "South Korea Stock Rescue Fund May Double as Talks Said to Begin",
+   "tema": "Cina ed economie emergenti",
+   "reparti": [
+    "Azionario",
+    "Obbligazionario",
+    "Macroeconomia"
+   ],
+   "impronta": [
+    "begin",
+    "double",
+    "fund",
+    "korea",
+    "may",
+    "rescue",
+    "south",
+    "stock",
+    "talks"
+   ],
+   "link": "https://www.bloomberg.com/news/articles/2026-11-29/south-korea-stock-rescue-fund-may-double-as-talks-said-to-begin",
+   "quando": "2026-11-29T07:03:15+00:00",
+   "messaggio": 1634,
+   "riassunto": "Il fondo di salvataggio azionario della Corea del Sud potrebbe raddoppiare raggiungendo circa 20.000 miliardi di won (15 miliardi di dollari). L'iniziativa arriva mentre l'industria finanziaria valuta un aumento dei propri impegni in vista dei colloqui con le autorità di regolamentazione. La mossa m"
   }
  ],
  "feed_guasti": {},
@@ -24118,13 +24120,13 @@
   "2026-11-25": 36,
   "2026-11-26": 14,
   "2026-11-27": 9,
-  "2026-11-28": 8
+  "2026-11-28": 9
  },
  "avviso_quota": "",
  "giri_senza_ia": 0,
  "avviso_ia": "",
  "giornata": {
-  "ora_notizie": "2026-11-28 22",
+  "ora_notizie": "2026-11-29 08",
   "chiusura": "2026-11-28",
   "apertura": "2026-11-29",
   "settimanale": "2026-W47"
