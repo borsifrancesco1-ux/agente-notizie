@@ -24895,11 +24895,11 @@
    "valore": 2.5
   },
   "Inflazione area euro (HICP, a/a)": {
-   "periodo": "2026-10",
-   "valore": 4.0
+   "periodo": "2026-11",
+   "valore": 3.7
   },
   "Inflazione Italia (IPCA, a/a)": {
-   "periodo": "2026-10",
+   "periodo": "2026-11",
    "valore": 5.6
   },
   "Disoccupazione area euro": {
@@ -24925,6 +24925,16 @@
    "nome": "Inflazione PCE di fondo USA (a/a)",
    "testo": "3,3% (ottobre 2026; precedente 3,1%)",
    "quando": "2026-11-25T14:01:42+00:00"
+  },
+  {
+   "nome": "Inflazione area euro (HICP, a/a)",
+   "testo": "3,7% (novembre 2026; precedente 4,0%; atteso 3,8%)",
+   "quando": "2026-12-01T10:01:20+00:00"
+  },
+  {
+   "nome": "Inflazione Italia (IPCA, a/a)",
+   "testo": "5,6% (novembre 2026; precedente 5,6%)",
+   "quando": "2026-12-01T10:01:20+00:00"
   }
  ],
  "pausa_fino": "",
