@@ -25486,12 +25486,12 @@
    "valore": 5.6
   },
   "Disoccupazione area euro": {
-   "periodo": "2026-09",
-   "valore": 6.5
+   "periodo": "2026-10",
+   "valore": 6.6
   },
   "Disoccupazione Italia": {
-   "periodo": "2026-09",
-   "valore": 6.3
+   "periodo": "2026-10",
+   "valore": 6.5
   },
   "PIL area euro (t/t)": {
    "periodo": "2026-Q3",
@@ -25518,6 +25518,16 @@
    "nome": "Inflazione Italia (IPCA, a/a)",
    "testo": "5,6% (novembre 2026; precedente 5,6%)",
    "quando": "2026-12-01T10:01:20+00:00"
+  },
+  {
+   "nome": "Disoccupazione area euro",
+   "testo": "6,6% (ottobre 2026; precedente 6,5%; atteso 6,5%; DATO ANOMALO: movimento 2,7 volte più ampio del solito rispetto agli ultimi 12 periodi)",
+   "quando": "2026-12-02T10:01:11+00:00"
+  },
+  {
+   "nome": "Disoccupazione Italia",
+   "testo": "6,5% (ottobre 2026; precedente 6,4%; atteso 6,3%)",
+   "quando": "2026-12-02T10:01:12+00:00"
   }
  ],
  "pausa_fino": "",
