@@ -25647,19 +25647,19 @@
    "valore": 3.26111744583808
   },
   "Nuovi occupati USA (non agricoli)": {
-   "periodo": "2026-10-01",
-   "valore": 165.0
+   "periodo": "2026-11-01",
+   "valore": -6.0
   },
   "Disoccupazione USA": {
-   "periodo": "2026-10-01",
-   "valore": 4.1
+   "periodo": "2026-11-01",
+   "valore": 4.0
   },
   "PIL USA (trimestre, annualizzato)": {
    "periodo": "2026-07-01",
    "valore": 4.3
   },
   "Tasso Fed (limite superiore)": {
-   "periodo": "2026-12-03",
+   "periodo": "2026-12-04",
    "valore": 4.0
   },
   "Tasso BCE sui depositi": {
@@ -25717,6 +25717,16 @@
    "nome": "Disoccupazione Italia",
    "testo": "6,5% (ottobre 2026; precedente 6,4%; atteso 6,3%)",
    "quando": "2026-12-02T10:01:12+00:00"
+  },
+  {
+   "nome": "Nuovi occupati USA (non agricoli)",
+   "testo": "−6 mila (novembre 2026; precedente +144 mila; atteso 92 mila; DATO ANOMALO: −98 mila sotto le attese)",
+   "quando": "2026-12-04T14:01:27+00:00"
+  },
+  {
+   "nome": "Disoccupazione USA",
+   "testo": "4,0% (novembre 2026; precedente 4,1%; atteso 4,1%)",
+   "quando": "2026-12-04T14:01:28+00:00"
   }
  ],
  "pausa_fino": "",
