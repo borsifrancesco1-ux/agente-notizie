@@ -1,39 +1,5 @@
 {
  "valutate": {
-  "07fd205da01c4eae": "2026-11-21T21:02:55+00:00",
-  "3361a44eac425deb": "2026-11-21T21:02:55+00:00",
-  "4d9c3a49fee95373": "2026-11-21T21:02:55+00:00",
-  "b28e9ae339c7da3e": "2026-11-21T21:02:55+00:00",
-  "985420d8fa390010": "2026-11-21T21:02:55+00:00",
-  "c7f2c0279d3cd1a8": "2026-11-21T21:02:55+00:00",
-  "544b6673b1c7a655": "2026-11-21T21:02:55+00:00",
-  "085af34104cff8a3": "2026-11-21T21:02:55+00:00",
-  "c1bbacc31cd99993": "2026-11-21T21:02:55+00:00",
-  "fdab1d7e6efecb63": "2026-11-21T21:02:55+00:00",
-  "c2dc8382b0c1e7cd": "2026-11-21T21:02:55+00:00",
-  "110ad29bcf19bf78": "2026-11-21T21:02:55+00:00",
-  "91bd142a46364322": "2026-11-21T21:02:55+00:00",
-  "1d9cc97eadd07203": "2026-11-21T21:02:55+00:00",
-  "19e8e20cee9ce185": "2026-11-21T21:02:55+00:00",
-  "59a4cf9fbf22fa8f": "2026-11-21T21:02:55+00:00",
-  "b4fa2e48ad69970f": "2026-11-21T21:02:55+00:00",
-  "3b2d402716adf405": "2026-11-21T21:02:55+00:00",
-  "4a099129f1f2bd62": "2026-11-21T21:02:55+00:00",
-  "5f37b93e9343be4f": "2026-11-21T21:02:55+00:00",
-  "54b2861c4920d956": "2026-11-21T21:02:55+00:00",
-  "4d7bd4e18f31555c": "2026-11-21T21:02:55+00:00",
-  "4c437208e8a91079": "2026-11-21T21:02:55+00:00",
-  "0d82072904308116": "2026-11-21T21:02:55+00:00",
-  "fd4a3c114ecbf8ac": "2026-11-21T21:02:55+00:00",
-  "389db1dff129555d": "2026-11-21T21:02:55+00:00",
-  "415631cd80d96b9f": "2026-11-21T21:02:55+00:00",
-  "c9b14d44be583d85": "2026-11-21T21:02:55+00:00",
-  "77fd568fc38fc3e6": "2026-11-21T21:02:55+00:00",
-  "bbea5eb8782eb060": "2026-11-21T21:02:55+00:00",
-  "447efe5e9d026d42": "2026-11-21T21:02:55+00:00",
-  "9767cdf723646665": "2026-11-21T21:02:55+00:00",
-  "d3ff9cef352ebb0c": "2026-11-21T21:02:55+00:00",
-  "30d963fef9f9f2ca": "2026-11-21T21:02:55+00:00",
   "fe0d06ffe3302af7": "2026-11-22T06:33:09+00:00",
   "d9bba287d9beb700": "2026-11-22T06:33:09+00:00",
   "94fa3830e120bb41": "2026-11-22T06:33:09+00:00",
@@ -15909,7 +15875,66 @@
   "abc7e7365a725548": "2026-12-05T19:03:21+00:00",
   "b285b61a48f4671f": "2026-12-05T19:03:21+00:00",
   "8287647dc4e7c8bf": "2026-12-05T19:03:21+00:00",
-  "2d227b588122d53a": "2026-12-05T19:03:21+00:00"
+  "2d227b588122d53a": "2026-12-05T19:03:21+00:00",
+  "3962e93735ae80f1": "2026-12-05T21:02:55+00:00",
+  "d066cf55df17b466": "2026-12-05T21:02:55+00:00",
+  "a7dd4bad404cfd79": "2026-12-05T21:02:55+00:00",
+  "9189732ca87cd0bc": "2026-12-05T21:02:55+00:00",
+  "8ec3e78a22b25df5": "2026-12-05T21:02:55+00:00",
+  "f4167027f8c69ff2": "2026-12-05T21:02:55+00:00",
+  "4fafd43bdc1983c8": "2026-12-05T21:02:55+00:00",
+  "861e2280454a8043": "2026-12-05T21:02:55+00:00",
+  "a625402e3c0f8423": "2026-12-05T21:02:55+00:00",
+  "63d844a76341078e": "2026-12-05T21:02:55+00:00",
+  "3b0d4ec55dd77d5c": "2026-12-05T21:02:55+00:00",
+  "11f5fe4e1b807214": "2026-12-05T21:02:55+00:00",
+  "61544bc84db3be93": "2026-12-05T21:02:55+00:00",
+  "0c5c67c76455a9a7": "2026-12-05T21:02:55+00:00",
+  "db9d05e789e501c0": "2026-12-05T21:02:55+00:00",
+  "96e026843b8c8125": "2026-12-05T21:02:55+00:00",
+  "041f4824a694f3c7": "2026-12-05T21:02:55+00:00",
+  "60aabf2d3780eac3": "2026-12-05T21:02:55+00:00",
+  "63f49fe59a1b3fdc": "2026-12-05T21:02:55+00:00",
+  "33bba0ec03f0f710": "2026-12-05T21:02:55+00:00",
+  "138ec4bf49bf3d81": "2026-12-05T21:02:55+00:00",
+  "130319e35c63b7b2": "2026-12-05T21:02:55+00:00",
+  "f220c9a17992b1f8": "2026-12-05T21:02:55+00:00",
+  "a0af5d9309cc0d85": "2026-12-05T21:02:55+00:00",
+  "a865acc389f65a8c": "2026-12-05T21:02:55+00:00",
+  "c58d13d34436eab6": "2026-12-05T21:02:55+00:00",
+  "154ecf6db944f26d": "2026-12-05T21:02:55+00:00",
+  "0d670274faa47015": "2026-12-05T21:02:55+00:00",
+  "836b8b1197015056": "2026-12-05T21:02:55+00:00",
+  "2e9d8247c393d435": "2026-12-05T21:02:55+00:00",
+  "a643ada97a3db6b8": "2026-12-05T21:02:55+00:00",
+  "42d500a7d57cd678": "2026-12-05T21:02:55+00:00",
+  "1a326cfb3114b8ce": "2026-12-05T21:02:55+00:00",
+  "a94f1072603204b4": "2026-12-05T21:02:55+00:00",
+  "992fc659a2dc9d42": "2026-12-05T21:02:55+00:00",
+  "3119b8da24b016e0": "2026-12-05T21:02:55+00:00",
+  "d2f212e5d2465265": "2026-12-05T21:02:55+00:00",
+  "c6b36c24778cc73e": "2026-12-05T21:02:55+00:00",
+  "7e6c618ac752b7ee": "2026-12-05T21:02:55+00:00",
+  "c31e445d63f82e2f": "2026-12-05T21:02:55+00:00",
+  "d78d742da575345c": "2026-12-05T21:02:55+00:00",
+  "995dab917b575e6b": "2026-12-05T21:02:55+00:00",
+  "738c8a1b77b87409": "2026-12-05T21:02:55+00:00",
+  "93b06801064a1c6d": "2026-12-05T21:02:55+00:00",
+  "465e5e1b4dbdd741": "2026-12-05T21:02:55+00:00",
+  "331e77ac6a70cc83": "2026-12-05T21:02:55+00:00",
+  "6368933dd411d7da": "2026-12-05T21:02:55+00:00",
+  "586be9def864b73a": "2026-12-05T21:02:55+00:00",
+  "996c41281229212b": "2026-12-05T21:02:55+00:00",
+  "7b16759f06e4e0f2": "2026-12-05T21:02:55+00:00",
+  "756088593df858cc": "2026-12-05T21:02:55+00:00",
+  "4ac0d249f5948c96": "2026-12-05T21:02:55+00:00",
+  "74a8fc48874a980d": "2026-12-05T21:02:55+00:00",
+  "c754a488d0838a77": "2026-12-05T21:02:55+00:00",
+  "09423806a43e6dcd": "2026-12-05T21:02:55+00:00",
+  "599bdbcf2d8bac51": "2026-12-05T21:02:55+00:00",
+  "29f3384f9b5f15a5": "2026-12-05T21:02:55+00:00",
+  "506da76cbe0c5708": "2026-12-05T21:02:55+00:00",
+  "38679fdedfedba59": "2026-12-05T21:02:55+00:00"
  },
  "inviate": [
   {
@@ -16624,34 +16649,6 @@
    "voti": {
     "a8dfe03fd20a": 1
    }
-  },
-  {
-   "id": "447efe5e9d026d42",
-   "titolo": "Il VIX supera 35 punti e Wall Street entra in tensione: la curva dei futures manda un segnale diverso",
-   "tema": "Rischi di mercato e volatilità",
-   "reparti": [
-    "Risk management",
-    "Azionario",
-    "Macroeconomia"
-   ],
-   "impronta": [
-    "curva",
-    "diverso",
-    "entra",
-    "futures",
-    "manda",
-    "punti",
-    "segnale",
-    "street",
-    "supera",
-    "tensione",
-    "vix",
-    "wall"
-   ],
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBOcWphUlhvcWpuS0RiTUNGU2V0SXRzc25HYU9NWjJWRkdIWVZpaEFHUzZUV3pwWEtGalQwdWhFMUszd01udnJDRjZ3WTZSOXdvaS1jcS1ndHg4cFlQRkluTzNhVzd2RjNlNkh1ZC1rUmhRTU1mVXdWcWtzWk5zX0k?oc=5",
-   "quando": "2026-11-21T21:02:56+00:00",
-   "messaggio": 1435,
-   "riassunto": "L'indice di volatilità VIX ha superato la soglia critica dei 35 punti, segnando un'impennata della tensione sui mercati azionari di Wall Street. Nel frattempo, la curva dei futures sui mercati derivati sta inviando segnali differenti rispetto ai movimenti spot, riflettendo una crescente incorniciata"
   },
   {
    "id": "216430f08308fff8",
@@ -25976,11 +25973,83 @@
    "quando": "2026-12-05T19:03:31+00:00",
    "messaggio": 1816,
    "riassunto": "La Cina ha risposto alle recenti tariffe commerciali annunciate dagli Stati Uniti minacciando misure necessarie di ritorsione, mentre continuano gli attriti nel Mar Cinese Meridionale dopo l'uso di cannoni ad acqua contro un'imbarcazione filippina. Il quadro geopolitico si conferma complesso per la "
+  },
+  {
+   "id": "f220c9a17992b1f8",
+   "titolo": "Big Tech’s Borrowing Slowdown Offers Relief to US Bond Investors",
+   "tema": "Obbligazioni societarie e default",
+   "reparti": [
+    "Obbligazionario",
+    "Risk management",
+    "Macroeconomia"
+   ],
+   "impronta": [
+    "big",
+    "bond",
+    "borrowing",
+    "investors",
+    "offers",
+    "relief",
+    "slowdown",
+    "tech"
+   ],
+   "link": "https://www.bloomberg.com/news/articles/2026-12-05/in-ai-tug-of-war-us-bond-investors-gain-ground-credit-weekly",
+   "quando": "2026-12-05T21:02:56+00:00",
+   "messaggio": 1817,
+   "riassunto": "Dopo la corsa sfrenata per finanziare la ricerca e le infrastrutture legate all'intelligenza artificiale, i colossi tecnologici potrebbero rallentare il ricorso al mercato dei corporate bond. Questa frenata nelle emissioni offre un notevole sollievo agli investitori obbligazionari statunitensi, alle"
+  },
+  {
+   "id": "995dab917b575e6b",
+   "titolo": "WTI Heads for Fifth Weekly Drop as Rising US Stocks and Supply Flows Pressure Prices",
+   "tema": "Energia e materie prime",
+   "reparti": [
+    "Macroeconomia",
+    "Geopolitica",
+    "Obbligazionario"
+   ],
+   "impronta": [
+    "december",
+    "finance",
+    "fully",
+    "futures",
+    "hike",
+    "interest",
+    "jkn",
+    "market",
+    "prices",
+    "rate"
+   ],
+   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFA1bUs0MGRBTlJMY29uRHZKUnZJeUxMQ3ZrM1VKWFdTdW9CQnNSNmZzam1MMjhWVGNfM3VGZll1bkU3bWNOWGJkVmNYb1dEc1U0QkJNNzFhVTRiRW9HUXBjSWVB?oc=5",
+   "quando": "2026-12-05T21:02:57+00:00",
+   "messaggio": 1818,
+   "riassunto": "I prezzi del petrolio si dirigono verso la quinta flessione settimanale consecutiva, penalizzati dall'aumento delle scorte statali di greggio e dai flussi di offerta che continuano a esercitare pressione al ribasso. Nel frattempo, l'organizzazione petrolifera OPEC si trova ad affrontare crescenti te"
+  },
+  {
+   "id": "738c8a1b77b87409",
+   "titolo": "Nasdaq 100 Forecast: NDX rises after Nvidia earnings calm AI worries",
+   "tema": "Borse, valutazioni e utili",
+   "reparti": [
+    "Azionario",
+    "Risk management"
+   ],
+   "impronta": [
+    "500",
+    "concentration",
+    "exposes",
+    "falls",
+    "risk",
+    "selloff",
+    "stock"
+   ],
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPOUtTXzRuZ1BRSkgxNVJLeDFjcFZ5T1FTRHFKWmZJX1dhSDcxVF9RdGstWm9RRG9qSEMyMEZmY2N4VlMtYmMzYVpHTll2UncySTlEOWI4a1JXMUxuYWxDa0R5WFM0RXMteW5RUnlsRjJHQm5pVDkwWDI5dmZfeW1rVHk5aEdvNm12dGpGdVNQbVNOWGNkZkpOYTNobEZyZDFSZWZyV1E2YTk3b1ZMbkVnSEY5cGNBdw?oc=5",
+   "quando": "2026-12-05T21:02:58+00:00",
+   "messaggio": 1819,
+   "riassunto": "I principali indici azionari statunitensi, tra cui l'S&P 500 e il Nasdaq 100, registrano movimenti contrastanti, oscillando tra le persistenti preoccupazioni sui rischi di concentrazione legati ai titoli tecnologici e i segnali di tenuta emersi dai recenti risultati societari. Le vendite e le revisi"
   }
  ],
  "feed_guasti": {},
  "feed_limitati": {
-  "Google News IT · economia italiana PIL Istat": 1
+  "Google News EN · oil prices OPEC": 1
  },
  "offset_telegram": 146280066,
  "richieste_ia": {
@@ -25998,14 +26067,14 @@
   "2026-12-02": 10,
   "2026-12-03": 9,
   "2026-12-04": 14,
-  "2026-12-05": 7
+  "2026-12-05": 8
  },
  "avviso_quota": "",
  "giri_senza_ia": 0,
  "avviso_ia": "",
  "giornata": {
-  "ora_notizie": "2026-12-05 20",
-  "chiusura": "2026-12-04",
+  "ora_notizie": "2026-12-05 22",
+  "chiusura": "2026-12-05",
   "apertura": "2026-12-05",
   "settimanale": "2026-W48"
  },
