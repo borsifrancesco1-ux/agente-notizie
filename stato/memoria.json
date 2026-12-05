@@ -1,32 +1,5 @@
 {
  "valutate": {
-  "86bdc7c67ad048f3": "2026-11-21T07:03:04+00:00",
-  "6023f65d2844cbbd": "2026-11-21T07:03:04+00:00",
-  "9df233805fe26ce3": "2026-11-21T07:03:04+00:00",
-  "bfbe997cd4a2b6c7": "2026-11-21T07:03:04+00:00",
-  "63dd9741ec817b84": "2026-11-21T07:03:04+00:00",
-  "d3a4f00e5b926e05": "2026-11-21T07:03:04+00:00",
-  "b722ec22ed1bdf9d": "2026-11-21T07:03:04+00:00",
-  "9dd3fa0e3b3c4af2": "2026-11-21T07:03:04+00:00",
-  "fd61b477c4cce06c": "2026-11-21T07:03:04+00:00",
-  "9a4e0994f2448020": "2026-11-21T07:03:04+00:00",
-  "a7bf14f2c2ff788a": "2026-11-21T07:03:04+00:00",
-  "2949fef60ee2fef4": "2026-11-21T07:03:04+00:00",
-  "12fe575d21c427c4": "2026-11-21T07:03:04+00:00",
-  "e8aaf2a764076d30": "2026-11-21T07:03:04+00:00",
-  "d2ef14e6431d9b4a": "2026-11-21T07:03:04+00:00",
-  "3625e16f7bd375e7": "2026-11-21T07:03:04+00:00",
-  "9db7b9b768e2abdf": "2026-11-21T07:03:04+00:00",
-  "a55ce17496475909": "2026-11-21T07:03:04+00:00",
-  "05a441cd55b9e9ba": "2026-11-21T07:03:04+00:00",
-  "b70658dca9479aa7": "2026-11-21T07:03:04+00:00",
-  "4a0f2ea4c381e174": "2026-11-21T07:03:04+00:00",
-  "d9787d4f122989a1": "2026-11-21T07:03:04+00:00",
-  "740bb7178138ce8c": "2026-11-21T07:03:04+00:00",
-  "9d62e0d98d65dfb9": "2026-11-21T07:03:04+00:00",
-  "1c2b42448cf53a94": "2026-11-21T07:03:04+00:00",
-  "81df100157c2ebf3": "2026-11-21T07:03:04+00:00",
-  "9ce5a492f2e93ad9": "2026-11-21T07:03:04+00:00",
   "5e2cc75378d389cd": "2026-11-21T09:02:58+00:00",
   "1091345f3c039b37": "2026-11-21T09:02:58+00:00",
   "289ed5a94c970b54": "2026-11-21T09:02:58+00:00",
@@ -15778,7 +15751,31 @@
   "5786db0b21915558": "2026-12-05T06:33:14+00:00",
   "f2086353550c68c8": "2026-12-05T06:33:14+00:00",
   "35ef8bcca63edeec": "2026-12-05T06:33:14+00:00",
-  "f1b4616d1a9a8b65": "2026-12-05T06:33:14+00:00"
+  "f1b4616d1a9a8b65": "2026-12-05T06:33:14+00:00",
+  "3ae36193eb00b1eb": "2026-12-05T07:03:13+00:00",
+  "e4556bb9bf2db7bd": "2026-12-05T07:03:13+00:00",
+  "391f63ec4c267dea": "2026-12-05T07:03:13+00:00",
+  "8933797e9dc64224": "2026-12-05T07:03:13+00:00",
+  "17da38a0f1370039": "2026-12-05T07:03:13+00:00",
+  "8e00b2f9e75e2f94": "2026-12-05T07:03:13+00:00",
+  "5f799b2773f4dd4b": "2026-12-05T07:03:13+00:00",
+  "68b8fac1a2aab8f7": "2026-12-05T07:03:13+00:00",
+  "5ba2d73bef1c1d07": "2026-12-05T07:03:13+00:00",
+  "85ae3e2ade105df6": "2026-12-05T07:03:13+00:00",
+  "9751564dddbf3497": "2026-12-05T07:03:13+00:00",
+  "3d77069ca4f5ebca": "2026-12-05T07:03:13+00:00",
+  "b69037cd621aea97": "2026-12-05T07:03:13+00:00",
+  "24507d629ea96307": "2026-12-05T07:03:13+00:00",
+  "fe429e95116b4745": "2026-12-05T07:03:13+00:00",
+  "ecd150ede4c46122": "2026-12-05T07:03:13+00:00",
+  "80a58b78a750c7d4": "2026-12-05T07:03:13+00:00",
+  "1a2978ec2c2cb7ed": "2026-12-05T07:03:13+00:00",
+  "19d43d7a091d7793": "2026-12-05T07:03:13+00:00",
+  "cf49cb3925d437a5": "2026-12-05T07:03:13+00:00",
+  "516d9eaee4fb05e3": "2026-12-05T07:03:13+00:00",
+  "f72f2c7b5c6ff0d6": "2026-12-05T07:03:13+00:00",
+  "52ab1cd2013ad5e4": "2026-12-05T07:03:13+00:00",
+  "b4b74cb019730e37": "2026-12-05T07:03:13+00:00"
  },
  "inviate": [
   {
@@ -16493,105 +16490,6 @@
    "voti": {
     "a8dfe03fd20a": 1
    }
-  },
-  {
-   "id": "d2ef14e6431d9b4a",
-   "titolo": "Oil shipped through Hormuz falls as Iranian strikes increase",
-   "tema": "Energia e materie prime",
-   "reparti": [
-    "Geopolitica",
-    "Macroeconomia"
-   ],
-   "impronta": [
-    "falls",
-    "hormuz",
-    "increase",
-    "iranian",
-    "oil",
-    "shipped",
-    "strikes",
-    "through"
-   ],
-   "link": "https://www.ft.com/content/5fbc2b9d-0360-4a1f-9e4a-3e86168cbbc5?syn-25a6b1a6=1",
-   "quando": "2026-11-21T07:03:04+00:00",
-   "messaggio": 1418,
-   "riassunto": "I flussi di petrolio spediti attraverso lo Stretto di Hormuz registrano un calo a causa dell'intensificarsi degli attacchi iraniani alle petroliere. Gli analisti descrivono la ripresa delle esportazioni di greggio mediorientale come sempre più fragile. La situazione mantiene elevata la tensione geop"
-  },
-  {
-   "id": "d9787d4f122989a1",
-   "titolo": "Chilean peso suffers one of its steepest weekly declines of 2026 as copper drops below $6 and the dollar surges",
-   "tema": "Debito emergente e rischio Paese",
-   "reparti": [
-    "Obbligazionario",
-    "Copertura",
-    "Macroeconomia"
-   ],
-   "impronta": [
-    "2026",
-    "below",
-    "chilean",
-    "copper",
-    "declines",
-    "dollar",
-    "drops",
-    "one",
-    "peso",
-    "steepest",
-    "suffers",
-    "surges",
-    "weekly"
-   ],
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOME9aUW5vTi1KOFA5NlRhZ2VLUC1pY2hNYkRZdTQwYThNRzRaVjNDMUhyT2w2cnB1VzJ2RTVBUmM2b0pvUkdYaXg0T0JIZ3A0dHFYOFNTR0xCQVJncDFacTJNeHZOTld1X2t4akNZVlVKWW5kYmEtVTVuaDdKUVF6Xw?oc=5",
-   "quando": "2026-11-21T07:03:05+00:00",
-   "messaggio": 1419,
-   "riassunto": "Il peso cileno ha registrato uno dei cali settimanali più ripidi del 2026, penalizzato dal crollo dei prezzi del rame sotto la soglia dei 6 dollari e dal contestuale rafforzamento globale del dollaro. La combinazione di debolezza delle materie prime e pressione valutaria accentua la vulnerabilità de"
-  },
-  {
-   "id": "740bb7178138ce8c",
-   "titolo": "S&P upgrades Uzbekistan's credit rating to BB+ for first time",
-   "tema": "Rating e merito di credito",
-   "reparti": [
-    "Obbligazionario",
-    "Risk management"
-   ],
-   "impronta": [
-    "credit",
-    "first",
-    "rating",
-    "time",
-    "upgrades",
-    "uzbekistan"
-   ],
-   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9sb3BzUGVlcjdMTGtVSWFFRlVTbHRlWWlDb3hVdl8wRko5ODZjOGIxQzFqb29PTDl3WUxER0V1SVk3b3hNZk1uWGdDd0M3OHNVLXN0ZlVIbkN2QmRmdXJB?oc=5",
-   "quando": "2026-11-21T07:03:06+00:00",
-   "messaggio": 1420,
-   "riassunto": "L'agenzia di rating S&P ha migliorato il merito di credito dell'Uzbekistan portandolo a BB+, segnando il primo traguardo di questo livello per il Paese. La promozione riflette i progressi nelle riforme economiche e la stabilità macroeconomica nonostante il contesto internazionale complesso. La decis"
-  },
-  {
-   "id": "1c2b42448cf53a94",
-   "titolo": "U.S. Dollar Moves Lower Amid Profit-Taking: Analysis For EUR/USD, GBP/USD, USD/CAD, USD/JPY",
-   "tema": "Cambi e costo della copertura",
-   "reparti": [
-    "Copertura",
-    "Macroeconomia"
-   ],
-   "impronta": [
-    "analysis",
-    "cad",
-    "dollar",
-    "eur",
-    "gbp",
-    "jpy",
-    "lower",
-    "moves",
-    "profit",
-    "taking",
-    "usd"
-   ],
-   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOTjRhTUlSMHRMaDMtZi1pcnJCS0Y4emVZY29QWmR0RGVVMnZTZml5LVBWQVp3eHY1ZFZFdTRQXzNDT2tRLTRDRFl3cklIQjBOQmUtSFBYaWlUVVREdkQ3djZybUZTNkxSRVpMUjEwb091c2tHVFRnWWJYb3hlRHp3WktJMjZ6Z29VNlhOXy1BOTZOVWdYdDFFMUlLM0xac2VfRm9lNzFndjF3RDJIOFdXcEJwY1I1SDdNeFc4WG02VkI1SUl1TlRZLV9EdFBNNVBXUHU0?oc=5",
-   "quando": "2026-11-21T07:03:07+00:00",
-   "messaggio": 1421,
-   "riassunto": "Il dollaro statunitense ha registrato un movimento al ribasso a causa di operazioni generalizzate di presa di beneficio dopo i recenti massimi. Le analisi tecniche sui principali cambi come EUR/USD, GBP/USD e USD/JPY evidenziano una fase di consolidamento dei corsi. Gli operatori valutano la sosteni"
   },
   {
    "id": "7b8c92d88f5ff262",
@@ -25766,12 +25664,59 @@
    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBjckp6aG9JUndkVVdDN1g0aThIcDMzWVp0VHFKSGl1ellUZUMtNTNCY1EyY1VmVVhPN21Id2ctcG9ULWpESURQeEZqendJMjBnbWZ6cW1oSXI0WWdwMmRUU3RrTDU1QkVsM3c?oc=5",
    "quando": "2026-12-05T06:33:20+00:00",
    "riassunto": "L'indice di volatilità VIX ha registrato una flessione rispetto ai picchi toccati a novembre, man mano che i mercati iniziano a prezzare i rischi macroeconomici e di politica monetaria previsti per il 2027. Tuttavia, i contratti future sul VIX continuano a segnalare aspettative di turbolenze ricorre"
+  },
+  {
+   "id": "19d43d7a091d7793",
+   "titolo": "FTSE barely changed ahead of three key central bank meetings",
+   "tema": "Fed",
+   "reparti": [
+    "Macroeconomia",
+    "Obbligazionario",
+    "Azionario"
+   ],
+   "impronta": [
+    "ahead",
+    "bank",
+    "barely",
+    "central",
+    "changed",
+    "ftse",
+    "key",
+    "meetings",
+    "three"
+   ],
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPQTJQbDREUkRWSHNsNmpPdXNjMlRfODZkMW1odlJuTUZzMFR5YS1FdzgwU2UxY1dPOXluTnNUUGcxV1JCQVUzUW5sSmdEZ043Y1BzeTVrOXlyMzNtaGplSEt4R2lFbDBEOElXdkRlZ2V2UXdGdVdXX2RsUEFobzlkc1RYb0RfSTZOUHQ2bnBEbUJlNk9WcnM4X0prNmxGYmZDQlJ6Q0l4Zw?oc=5",
+   "quando": "2026-12-05T07:03:14+00:00",
+   "messaggio": 1797,
+   "riassunto": "I mercati azionari restano prudenti in attesa delle imminenti decisioni di politica monetaria di tre banche centrali chiave, tra cui Federal Reserve e BCE. Gli analisti segnalano aspettative diffuse di nuovi aumenti dei tassi di interesse per frenare l'inflazione persistente. Tale scenario continua "
+  },
+  {
+   "id": "24507d629ea96307",
+   "titolo": "World petrol body OPEC under strain as Iraq considers withdrawing",
+   "tema": "Energia e materie prime",
+   "reparti": [
+    "Geopolitica",
+    "Macroeconomia"
+   ],
+   "impronta": [
+    "body",
+    "considers",
+    "iraq",
+    "opec",
+    "petrol",
+    "strain",
+    "under",
+    "withdrawing",
+    "world"
+   ],
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOSEpScklNT0dmMEIyWWQ5WngzaHl2Smx5Q29Xd0szbmljanh5eW5iRk5qeWVlUzJYQ2hBUDFvYTQxTXg4dlNjdVQ3ejFwUWJPRW1aTUVoR3lweEtPNldwT1BEcE1VdFFQT2pUQXA1amRRUWV3bm5jaHV1Tm9DeHJVY3lsNTIxNTQ1WVlva3lVZm5ib0ZuU1FOWFo5T092WjlzY0h6dA?oc=5",
+   "quando": "2026-12-05T07:03:15+00:00",
+   "messaggio": 1798,
+   "riassunto": "L'organizzazione petrolifera OPEC si trova ad affrontare nuove tensioni interne a causa dell'ipotesi di ritiro avanzata dall'Iraq. Questa situazione di incertezza geopolitica e gestionale mette a rischio la coesione del cartello e la stabilità delle quote di produzione concordate. Gli operatori moni"
   }
  ],
  "feed_guasti": {},
- "feed_limitati": {
-  "Google News IT · BCE tassi": 1
- },
+ "feed_limitati": {},
  "offset_telegram": 146280066,
  "richieste_ia": {
   "2026-11-21": 15,
@@ -25787,13 +25732,13 @@
   "2026-12-01": 11,
   "2026-12-02": 10,
   "2026-12-03": 9,
-  "2026-12-04": 13
+  "2026-12-04": 14
  },
  "avviso_quota": "",
  "giri_senza_ia": 0,
  "avviso_ia": "",
  "giornata": {
-  "ora_notizie": "2026-12-04 22",
+  "ora_notizie": "2026-12-05 08",
   "chiusura": "2026-12-04",
   "apertura": "2026-12-05",
   "settimanale": "2026-W48"
