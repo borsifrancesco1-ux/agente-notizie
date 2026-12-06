@@ -1,24 +1,5 @@
 {
  "valutate": {
-  "cfb621ac215688c0": "2026-11-22T07:03:17+00:00",
-  "6955b4d3a284a20c": "2026-11-22T07:03:17+00:00",
-  "dfb4527a2d4d2c34": "2026-11-22T07:03:17+00:00",
-  "2ab64b3ca514a8c0": "2026-11-22T07:03:17+00:00",
-  "6d8359abdb7ea4f8": "2026-11-22T07:03:17+00:00",
-  "88f9e8452353b3e8": "2026-11-22T07:03:17+00:00",
-  "a89df149985467ea": "2026-11-22T07:03:17+00:00",
-  "f517e7ee2f9c04e7": "2026-11-22T07:03:17+00:00",
-  "e1a800843e3c0bda": "2026-11-22T07:03:17+00:00",
-  "5e45645d49f20e12": "2026-11-22T07:03:17+00:00",
-  "e54cafe1a4104ce4": "2026-11-22T07:03:17+00:00",
-  "97ab1182f2205ad0": "2026-11-22T07:03:17+00:00",
-  "48c17d161b1a8f99": "2026-11-22T07:03:17+00:00",
-  "fafd5562dca7b3f3": "2026-11-22T07:03:17+00:00",
-  "36bc2e522dafadc3": "2026-11-22T07:03:17+00:00",
-  "80a745454fc2950c": "2026-11-22T07:03:17+00:00",
-  "423b16c5d159d053": "2026-11-22T07:03:17+00:00",
-  "66b04858e79ff69f": "2026-11-22T07:03:17+00:00",
-  "67cb7447bff5f90c": "2026-11-22T07:03:17+00:00",
   "363be724f1d53d1d": "2026-11-22T09:02:35+00:00",
   "c17696e4128fd562": "2026-11-22T09:02:35+00:00",
   "238f6ee00978abdb": "2026-11-22T09:02:35+00:00",
@@ -15957,7 +15938,9 @@
   "053478fb3d05e795": "2026-12-06T06:32:59+00:00",
   "cb98e418cfd2c70f": "2026-12-06T06:32:59+00:00",
   "5fa7cc83ee961b4d": "2026-12-06T06:32:59+00:00",
-  "b40485a0d21694ff": "2026-12-06T06:32:59+00:00"
+  "b40485a0d21694ff": "2026-12-06T06:32:59+00:00",
+  "a462daf48fd7db0d": "2026-12-06T07:07:21+00:00",
+  "18e3cfdbe3365779": "2026-12-06T07:07:21+00:00"
  },
  "inviate": [
   {
@@ -16672,54 +16655,6 @@
    "voti": {
     "a8dfe03fd20a": 1
    }
-  },
-  {
-   "id": "a89df149985467ea",
-   "titolo": "Argentina’s borrowing costs jump as Milei’s falling popularity rattles investors",
-   "tema": "Debito emergente e rischio Paese",
-   "reparti": [
-    "Obbligazionario",
-    "Geopolitica",
-    "Macroeconomia"
-   ],
-   "impronta": [
-    "argentina",
-    "borrowing",
-    "costs",
-    "falling",
-    "investors",
-    "jump",
-    "milei",
-    "popularity",
-    "rattles"
-   ],
-   "link": "https://www.ft.com/content/f3ecede4-74a3-431a-89c5-a06fcd30812a?syn-25a6b1a6=1",
-   "quando": "2026-11-22T07:03:18+00:00",
-   "messaggio": 1438,
-   "riassunto": "I costi di indebitamento dell'Argentina sono balzati a causa del calo di popolarità del presidente Javier Milei e dei crescenti timori sui rischi legati al debito per il 2027. Gli investitori appaiono preoccupati per i piani di finanziamento del governo e per la tenuta del consenso in vista delle el"
-  },
-  {
-   "id": "fafd5562dca7b3f3",
-   "titolo": "Brent Crude Price $92.57 Before OPEC+ Sets 2027 Quotas",
-   "tema": "Energia e materie prime",
-   "reparti": [
-    "Geopolitica",
-    "Macroeconomia"
-   ],
-   "impronta": [
-    "2027",
-    "before",
-    "brent",
-    "crude",
-    "opec",
-    "price",
-    "quotas",
-    "sets"
-   ],
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPUllmakI5SmM0MHdIRTZHSVZvWU5vZ0RrYmpJZUQ1R0xTS2R3YzF1dEdQdlp4bldUaUphUnhUYU56LTQycEJjc25YenpTMXI2ZEZPQmZlRXctMmdLekN0QVBOT0lMbHhwS1BpU2p2ZXp5c1BidjEtNjB6LTZ4RUZSMmZXUUYzcDNmQ2JxOUtyYkt1Wlh4SlQxSngwejNqcURVZG9XM3laREdRSmFLVklCMG5zUUxib2t6OVQxa1ln?oc=5",
-   "quando": "2026-11-22T07:03:18+00:00",
-   "messaggio": 1439,
-   "riassunto": "I prezzi del petrolio Brent si mantengono stabili intorno a quota 92,57 dollari al barile mentre il mercato attende le decisioni dell'OPEC+ in merito alle quote di produzione per il 2027. L'attesa per le prossime mosse del cartello petrolifero alimenta l'incertezza sull'offerta globale di energia. G"
   },
   {
    "id": "363be724f1d53d1d",
@@ -26114,10 +26049,53 @@
    "riassunto": "Il direttore della CIA John Ratcliffe ha dichiarato che l'Iran non avrà più entrate derivanti dal petrolio entro la fine dell'anno, per la prima volta in 47 anni. La stretta è guidata dall'inasprimento della pressione economica e dal blocco delle esportazioni imposto dagli Stati Uniti. Tale scenario"
   }
  ],
- "feed_guasti": {},
- "feed_limitati": {
-  "Google News EN · RELX": 1
+ "feed_guasti": {
+  "Reuters": 1,
+  "FXStreet": 1,
+  "Milano Finanza": 1,
+  "Consob": 1,
+  "Agenzia delle Entrate": 1,
+  "Nasdaq · Eni": 1,
+  "Google News IT · Eni": 1,
+  "Google News EN · Eni": 1,
+  "Google News EN · Holcim": 1,
+  "Google News EN · RELX": 1,
+  "Google News EN · Amadeus IT Group": 1,
+  "Google News EN · Wolters Kluwer": 1,
+  "Google News EN · VAT Group": 1,
+  "Google News EN · Kongsberg Gruppen": 1,
+  "Google News EN · Eiffage": 1,
+  "Google News EN · A.P. Møller-Maersk": 1,
+  "Google News EN · Bouygues": 1,
+  "Google News IT · BCE tassi": 1,
+  "Google News EN · FOMC Fed rates": 1,
+  "Google News EN · Treasury yields term premium": 1,
+  "Google News EN · inflation expectations breakeven": 1,
+  "Google News EN · investment grade credit spreads": 1,
+  "Google News EN · emerging market sovereign bonds spreads": 1,
+  "Google News IT · rating Italia Moody's Fitch S&P": 1,
+  "Google News EN · sovereign credit rating downgrade": 1,
+  "Google News EN · S&P 500 concentration megacap tech": 1,
+  "Google News EN · China economy stimulus": 1,
+  "Google News IT · cambio euro dollaro": 1,
+  "Google News IT · valute emergenti": 1,
+  "Google News EN · currency hedging costs euro dollar": 1,
+  "Google News EN · EUR/USD dollar euro outlook": 1,
+  "Google News EN · emerging market currencies": 1,
+  "Google News EN · dollar index Fed ECB rate differential": 1,
+  "Google News IT · economia italiana PIL Istat": 1,
+  "Google News EN · eurozone economy PMI": 1,
+  "Google News IT · geopolitica mercati finanziari": 1,
+  "Google News EN · geopolitical risk markets": 1,
+  "Google News EN · tariffs trade war": 1,
+  "Google News EN · oil prices OPEC": 1,
+  "Google News IT · spread BTP Bund": 1,
+  "Google News IT · volatilità mercati rischio": 1,
+  "Google News EN · market volatility VIX risk-off": 1,
+  "Google News IT · tassazione rendite finanziarie": 1,
+  "Google News IT · Consob MiFID risparmiatori": 1
  },
+ "feed_limitati": {},
  "offset_telegram": 146280066,
  "richieste_ia": {
   "2026-11-22": 17,
@@ -26133,13 +26111,13 @@
   "2026-12-02": 10,
   "2026-12-03": 9,
   "2026-12-04": 14,
-  "2026-12-05": 9
+  "2026-12-05": 10
  },
  "avviso_quota": "",
  "giri_senza_ia": 0,
  "avviso_ia": "",
  "giornata": {
-  "ora_notizie": "2026-12-05 22",
+  "ora_notizie": "2026-12-06 08",
   "chiusura": "2026-12-05",
   "apertura": "2026-12-06",
   "settimanale": "2026-W48"
