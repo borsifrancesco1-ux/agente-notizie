@@ -26208,8 +26208,7 @@
  ],
  "feed_guasti": {},
  "feed_limitati": {
-  "Google News EN · emerging market sovereign bonds spreads": 1,
-  "Google News EN · currency hedging costs euro dollar": 1
+  "Google News IT · valute emergenti": 1
  },
  "offset_telegram": 146280066,
  "richieste_ia": {
@@ -26227,10 +26226,10 @@
   "2026-12-04": 14,
   "2026-12-05": 10,
   "2026-12-06": 10,
-  "2026-12-07": 6
+  "2026-12-07": 14
  },
  "avviso_quota": "",
- "giri_senza_ia": 0,
+ "giri_senza_ia": 1,
  "avviso_ia": "",
  "giornata": {
   "ora_notizie": "2026-12-07 14",
