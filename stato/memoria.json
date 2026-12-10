@@ -26377,10 +26377,7 @@
   }
  ],
  "feed_guasti": {},
- "feed_limitati": {
-  "Google News EN · Amadeus IT Group": 1,
-  "Google News EN · EUR/USD dollar euro outlook": 1
- },
+ "feed_limitati": {},
  "offset_telegram": 146280066,
  "richieste_ia": {
   "2026-11-26": 14,
@@ -26397,11 +26394,11 @@
   "2026-12-07": 26,
   "2026-12-08": 31,
   "2026-12-09": 18,
-  "2026-12-10": 12
+  "2026-12-10": 20
  },
  "avviso_quota": "",
- "giri_senza_ia": 1,
- "avviso_ia": "",
+ "giri_senza_ia": 2,
+ "avviso_ia": "2026-12-10",
  "giornata": {
   "ora_notizie": "2026-12-10 14",
   "chiusura": "2026-12-09",
