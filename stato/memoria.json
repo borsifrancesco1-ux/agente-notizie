@@ -26640,9 +26640,7 @@
   }
  ],
  "feed_guasti": {},
- "feed_limitati": {
-  "Google News IT · geopolitica mercati finanziari": 1
- },
+ "feed_limitati": {},
  "offset_telegram": 146280066,
  "richieste_ia": {
   "2026-11-27": 9,
@@ -26659,10 +26657,10 @@
   "2026-12-08": 31,
   "2026-12-09": 18,
   "2026-12-10": 33,
-  "2026-12-11": 1
+  "2026-12-11": 9
  },
  "avviso_quota": "",
- "giri_senza_ia": 0,
+ "giri_senza_ia": 1,
  "avviso_ia": "2026-12-10",
  "giornata": {
   "ora_notizie": "2026-12-11 10",
