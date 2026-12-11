@@ -58,6 +58,48 @@ def componi(titolo: str, riassunto: str, perche: str, icona: str, tema: str, vot
     return "\n".join(righe)
 
 
+RIASSUNTI_GIRO = (400, 300, 220, 160, 100, 0)  # lunghezze del riassunto provate, dalla più lunga
+
+
+def componi_giro(voci: list[dict], giorno: datetime, ora: str) -> str:
+    """Tutte le notizie del giro in un solo messaggio HTML, entro LUNGHEZZA_MASSIMA caratteri visibili.
+    voci: dict con titolo, riassunto, impatto (può essere vuoto), icona, reparti, fonti e
+    aggiorna_titolo (il titolo della notizia già inviata che questa aggiorna, altrimenti vuoto).
+    Se non entrano, i riassunti si accorciano e, in ultimo, si tolgono le ultime voci.
+    Senza voci restituisce una stringa vuota: non c'è nulla da inviare."""
+    if not voci:
+        return ""
+    data = f"{GIORNI[giorno.weekday()]} {giorno.day} {MESI[giorno.month - 1]}"
+    testa = f"🗞 <b>Notizie delle {esc(ora)}</b>\n<i>{data}</i>"
+    for massimo in RIASSUNTI_GIRO:
+        blocchi = [_blocco_giro(numero, v, massimo) for numero, v in enumerate(voci, 1)]
+        testo = testa + "".join(blocchi)
+        if visibile(testo) <= LUNGHEZZA_MASSIMA:
+            return testo
+    testo = testa
+    for blocco in blocchi:
+        if visibile(testo + blocco) > LUNGHEZZA_MASSIMA:
+            break
+        testo += blocco
+    return testo
+
+
+def _blocco_giro(numero: int, v: dict, massimo_riassunto: int) -> str:
+    """Una notizia del messaggio unico; con massimo_riassunto 0 il riassunto non c'è."""
+    righe = []
+    if v.get("aggiorna_titolo"):
+        righe.append(f"🔄 <b>Aggiornamento</b> di «{esc(v['aggiorna_titolo'][:90])}»")
+    righe.append(f"{numero}. " + " ".join(hashtag(r) for r in v.get("reparti") or []))
+    righe.append(titolo_notizia(v["icona"], v["titolo"]))
+    if v.get("riassunto") and massimo_riassunto:
+        righe.append(esc(breve(v["riassunto"], massimo_riassunto)))
+    if v.get("impatto"):
+        righe.append("🧭 " + frecce(esc(v["impatto"])).replace("\n", " · "))
+    if v.get("fonti"):
+        righe.append(link_testuali(v["fonti"], massimo=2).strip())
+    return "\n\n" + "\n".join(r.rstrip() for r in righe)
+
+
 def tabella(righe: list) -> str:
     """Valori in un blocco a larghezza fissa, come i numeri della settimana: nome a sinistra, poi
     livello, variazione e data allineati a destra. righe: tuple di testi, es. ("EUR/USD", "1,1257",
