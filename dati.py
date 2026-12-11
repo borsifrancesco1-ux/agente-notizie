@@ -383,7 +383,7 @@ def anomalia(nuovo: dict, atteso: str, sigma: float) -> str:
     return "; ".join(motivi)
 
 
-def messaggio_dato(nuovo: dict, atteso: str, etichetta_perche: str, motivo_anomalia: str = "",
+def messaggio_dato(nuovo: dict, atteso: str, motivo_anomalia: str = "",
                    mercati: list[tuple[str, str]] | None = None, periodo_mercati: str = "") -> str:
     """mercati: righe di reazione(); periodo_mercati: da quando, es. "dalle 14:30" o "nell'ultima ora"."""
     ind, ultima, precedente = nuovo["indicatore"], nuovo["ultima"], nuovo["precedente"]
@@ -402,8 +402,6 @@ def messaggio_dato(nuovo: dict, atteso: str, etichetta_perche: str, motivo_anoma
     if atteso:
         dettagli.append(f"atteso {notifiche.esc(atteso)}")
     righe += ["", " · ".join(dettagli)]
-    if ind.get("perche"):
-        righe += ["", f"🎯 <i>{notifiche.esc(etichetta_perche)}:</i> {notifiche.esc(ind['perche'])}"]
     if mercati:
         righe += ["", f"📈 <i>Reazione dei mercati {notifiche.esc(periodo_mercati)}</i>\n{notifiche.tabella(mercati)}"]
     righe += ["", f"🔗 <a href=\"{notifiche.esc(link_fonte(ind), virgolette=True)}\">{_nome_fonte(ind)}</a>"]

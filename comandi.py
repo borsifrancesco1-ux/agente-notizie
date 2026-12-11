@@ -112,7 +112,7 @@ per il team descritto nel profilo.
 - "sinonimi": altri nomi con cui compare nei titoli dei giornali, compresi i vertici noti (massimo 4);
 - "icona": una emoji adatta al settore;
 - "reparti": da 1 a 3 reparti del team a cui interessa, scelti tra quelli elencati;
-- "perche": una frase su perché seguirla per il portafoglio del profilo.
+- "perche": una frase su perché seguirla, in base al profilo.
 """
 SCHEMA_TITOLO = {
     "type": "OBJECT",

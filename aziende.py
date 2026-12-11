@@ -402,7 +402,7 @@ DATI = {  # nome: (cosa contiene, per l'IA che sceglie; funzione)
 }
 PANORAMICA = ["profilo", "prezzo", "valutazione", "crescita", "redditivita", "rischio"]
 
-ISTRUZIONI_PIANO = """Sei l'assistente di un team universitario che gestisce un portafoglio simulato. L'utente
+ISTRUZIONI_PIANO = """Sei l'assistente di un team che segue i mercati finanziari. L'utente
 chiede informazioni su una o più società quotate. Prepara la ricerca nella piattaforma di dati finanziari,
 che contiene le società quotate negli USA (comprese le estere quotate anche a New York):
 - "societa": le società citate (massimo 3), ognuna con "nome", "simbolo_usa" (il ticker della borsa USA,

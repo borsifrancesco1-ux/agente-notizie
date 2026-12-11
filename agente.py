@@ -177,8 +177,6 @@ class Giro:
         self.icone = {t["nome"]: t.get("icona") or ICONA_PREDEFINITA for t in temi}
         self.reparti_dei_temi = {t["nome"]: t.get("reparti") or [] for t in temi}
         self.nomi_reparti = [r["nome"] for r in self.config.get("reparti") or []]
-        self.etichetta_perche = self.opzioni.get("etichetta_perche", "Perché conta")
-        self.etichetta_impatto = self.opzioni.get("etichetta_impatto", "Impatto atteso")
 
     # ---------- azioni ----------
 
@@ -239,7 +237,7 @@ class Giro:
             area = ind.get("area") or ("usa" if ind["fonte"] == "fred" else "euro")
             mercati = dati.reazione(self.config, area, dal)
             periodo = f"dalle {dal.astimezone(self.fuso):%H:%M}" if uscita else "nell'ultima ora"
-            testo = dati.messaggio_dato(nuovo, atteso, self.etichetta_perche, motivo, mercati, periodo)
+            testo = dati.messaggio_dato(nuovo, atteso, motivo, mercati, periodo)
             if self.invia(testo):
                 self.memoria.registra_dato(ind["nome"], dati.riassunto_dato(nuovo, atteso, motivo), ind.get("reparti") or [])
                 self.invia_iscritti(testo, ind.get("reparti") or [], silenzioso=False)
@@ -370,7 +368,7 @@ class Giro:
         else:  # nessun motore in config.yaml: si sceglie solo con le parole chiave
             scelte = [{"gruppo": g, "voto": None, "tema": min(g.titoli or g.temi or {""}), "reparti": [],
                        "titolo": g.principale.titolo, "riassunto": g.principale.descrizione,
-                       "perche_conta": "", "impatto": "", "aggiorna": None, "nota": "filtro a parole chiave"}
+                       "impatto": "", "aggiorna": None, "nota": "filtro a parole chiave"}
                       for g in scelta_senza_ia(candidati, massimo)]
         for s in scelte:
             g = s["gruppo"]
@@ -483,7 +481,7 @@ class Giro:
         g = s["gruppo"]
         self.memoria.registra_invio(id_notifica, s["titolo"], s["tema"], s["reparti"], g.impronta, g.principale.link,
                                     messaggio, s.get("riassunto", ""),
-                                    {"perche": s.get("perche_conta", ""), "impatto": s.get("impatto", ""),
+                                    {"impatto": s.get("impatto", ""),
                                      "voto": s.get("voto"), "fonti": g.fonti()[:6]})
 
     def invia_iscritti(self, testo: str, reparti: list[str], silenzioso: bool, tastiera: dict | None = None) -> None:

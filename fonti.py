@@ -64,7 +64,7 @@ def elenco_feed(config: dict) -> list[Feed]:
             "ticker_usa": t.get("ticker_usa"),
             "query": urllib.parse.quote_plus(t.get("ricerca") or f'"{t["nome"]}"'),
         }
-        scelti = t.get("feed")  # facoltativo: solo alcuni feed dedicati (es. per le aziende in portafoglio)
+        scelti = t.get("feed")  # facoltativo: solo alcuni feed dedicati (es. solo Yahoo Finance per le società americane)
         for modello in config.get("feed_per_titolo") or []:
             if scelti and modello["nome"] not in scelti:
                 continue

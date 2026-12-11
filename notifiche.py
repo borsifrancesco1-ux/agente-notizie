@@ -25,39 +25,6 @@ def hashtag(reparto: str) -> str:
     return "#" + "".join(parola[:1].upper() + parola[1:] for parola in re.findall(r"\w+", reparto))
 
 
-def componi(titolo: str, riassunto: str, perche: str, icona: str, tema: str, voto: int | None,
-            reparti: list[str], etichetta_perche: str = "Perché conta", nota: str = "",
-            impatto: str = "", etichetta_impatto: str = "Impatto atteso", aggiornamento: bool = False,
-            mercati: list | None = None, aggiorna_titolo: str = "", valori: list | None = None) -> str:
-    """Notizia in HTML: reparti, icona e titolo, riassunto, perché conta, impatto atteso, mercati,
-    tema e voto. aggiornamento: la notizia aggiunge novità a una già inviata (va in risposta a quella);
-    aggiorna_titolo: il titolo di quella notizia, se non si può rispondere al suo messaggio
-    (es. era nel riepilogo della notte); mercati: come si sono mosse le quotazioni nell'ultima ora;
-    valori: prezzo attuale delle società citate e livello di tassi, cambi o materie prime toccati
-    (mercati e valori: righe per tabella)."""
-    righe = []
-    if aggiornamento:
-        righe.append("🔄 <b>Aggiornamento</b>" + (f" di «{esc(aggiorna_titolo[:90])}»" if aggiorna_titolo else ""))
-    if reparti:
-        righe.append(" ".join(hashtag(r) for r in reparti))
-    righe.append(titolo_notizia(icona, titolo))
-    if riassunto:
-        righe += ["", esc(riassunto)]
-    # ogni sezione separata da una riga vuota, con l'etichetta in grassetto
-    if valori:
-        righe += ["", f"💹 <b>Valori</b>\n{tabella(valori)}"]
-    if mercati:
-        righe += ["", f"📊 <b>Mercati nell'ultima ora</b>\n{tabella(mercati)}"]
-    if impatto:
-        righe += ["", f"🧭 <b>{esc(etichetta_impatto)}</b>\n{frecce(esc(impatto))}"]
-    if perche:
-        righe += ["", f"🎯 <b>{esc(etichetta_perche)}</b>\n{esc(perche)}"]
-    info = [x for x in (f"🏷 {esc(tema)}" if tema else "", f"{voto}/10" if voto else "", esc(nota)) if x]
-    if info:
-        righe += ["", " · ".join(info)]
-    return "\n".join(righe)
-
-
 RIASSUNTI_GIRO = (400, 300, 220, 160, 100, 0)  # lunghezze del riassunto provate, dalla più lunga
 
 
@@ -155,7 +122,7 @@ def riepilogo_notte(voci: list[dict], giorno: datetime, prima_notizia: str, cale
     if not voci and notte_in_attesa:
         return testo + f"\n\n🌙 Le notizie della notte arrivano con i primi aggiornamenti della giornata.{fine}"
     if not voci:
-        return testo + f"\n\n🌙 Notte tranquilla: nessuna notizia rilevante per il PSP.{fine}"
+        return testo + f"\n\n🌙 Notte tranquilla: nessuna notizia rilevante.{fine}"
 
     testo += "\n\n🌙 <b>Cosa è successo nella notte</b>"
     for numero, v in enumerate(voci, 1):

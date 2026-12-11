@@ -58,10 +58,8 @@ nuove (titolo, testata con il tipo di fonte, data, breve descrizione). Devi:
    - "riassunto": tre o quattro frasi in italiano (massimo 500 caratteri) che uniscono quanto riportano
      tutte le notizie del gruppo: cosa è successo, i numeri chiave, il contesto (cause, precedenti,
      reazione dei mercati);
-   - "perche_conta": una o due frasi in italiano (massimo 220 caratteri): perché il fatto conta per il
-     portafoglio o il progetto, senza ripetere il riassunto;
-   - "impatto": il possibile effetto sulle attività del portafoglio, solo tra quelle elencate in
-     ATTIVITÀ DEL PORTAFOGLIO, con una freccia ↑ o ↓ ciascuna (es. "Treasury ↓ · dollaro ↑ · BTP ↓");
+   - "impatto": il possibile effetto sui mercati, solo tra le attività elencate in
+     MERCATI E ATTIVITÀ, con una freccia ↑ o ↓ ciascuna (es. "Treasury ↓ · dollaro ↑ · BTP ↓");
      niente voci generiche come "geopolitica", "energia" o "volatilità"; vuoto se l'effetto non è
      ragionevolmente chiaro;
    - "reparti": da 1 a 3 reparti del team (vedi REPARTI DEL TEAM) a cui il fatto è più utile,
@@ -77,7 +75,7 @@ nuove (titolo, testata con il tipo di fonte, data, breve descrizione). Devi:
    così la risposta resta breve.
 
 Scala dei voti:
-- 9-10: evento che muove i mercati o il portafoglio seguito (decisione di una banca centrale,
+- 9-10: evento che muove i mercati (decisione di una banca centrale,
   dato macro chiave fuori dalle attese, cambi di rating sovrani, forti movimenti di tassi, spread,
   cambi o borse); il 9-10 fa suonare il telefono, quindi usalo solo per fatti davvero importanti;
 - 7-8: notizia nuova e specifica su un tema seguito; comunicati e discorsi di BCE, Fed
@@ -85,15 +83,12 @@ Scala dei voti:
 - 6: analisi, commento o notizia di contesto utile ad almeno uno dei reparti del team;
 - 4-5: notizia marginale, ripetitiva o anteprima senza contenuti;
 - 1-3: irrilevante, generica, promozionale o acchiappaclic.
-Le AZIENDE IN PORTAFOGLIO (tra i TITOLI SEGUITI, quelle segnate «in portafoglio») sono le azioni che il
-team ha comprato: una notizia nuova e specifica su una di loro (risultati e previsioni, operazioni
-societarie, rating, cause e multe, cambi al vertice, dividendi e riacquisti di azioni, forti movimenti
-del titolo, fatti di settore che la toccano direttamente) vale 7-8, un evento che muove molto il titolo
-9; più alto il peso in portafoglio, più conta. Restano a 1-4 gli articoli promozionali o generici sul
-titolo ("conviene comprarlo?", "3 motivi per...", classifiche, previsioni di prezzo senza fatti nuovi).
-Gli altri TITOLI SEGUITI (es. Eni) sono fuori dal portafoglio gestito: notizie di routine su di loro
-(contratti, scoperte, dichiarazioni, prezzi dei carburanti, controllate) valgono al massimo 5; solo eventi
-straordinari sul titolo (risultati molto sorprendenti, operazioni societarie, crolli) arrivano a 9.
+I TITOLI SEGUITI, se ce ne sono, sono singole società: una notizia nuova e specifica su una di loro
+(risultati e previsioni, operazioni societarie, rating, cause e multe, cambi al vertice, dividendi e
+riacquisti di azioni, forti movimenti del titolo, fatti di settore che la toccano direttamente) vale 7-8,
+un evento che muove molto il titolo 9. Restano a 1-4 gli articoli promozionali o generici sul titolo
+("conviene comprarlo?", "3 motivi per...", classifiche, previsioni di prezzo senza fatti nuovi). Per un
+titolo con una soglia propria contano solo i fatti che la superano.
 Tipi di fonte: (istituzione) banca centrale o autorità; (testata) testata giornalistica principale;
 (ricerca web) sito trovato con una ricerca. A parità di contenuto preferisci istituzioni e testate;
 dai voti bassi ai fatti riportati solo da siti poco autorevoli e alle previsioni generiche senza fatti
@@ -125,7 +120,6 @@ def _schema(temi: list[str], reparti: list[str], valori: list[str]) -> dict:
                         "motivo": testo,
                         "titolo": testo,
                         "riassunto": testo,
-                        "perche_conta": testo,
                         "impatto": testo,
                         "reparti": {"type": "ARRAY",
                                     "items": {"type": "STRING", "format": "enum", "enum": reparti}},
@@ -135,7 +129,7 @@ def _schema(temi: list[str], reparti: list[str], valori: list[str]) -> dict:
                         "valori": {"type": "ARRAY", "items": valore},
                     },
                     "required": ["ids", "voto", "tema", "gia_inviata", "aggiorna", "motivo",
-                                 "titolo", "riassunto", "perche_conta", "impatto", "reparti", "aziende", "valori"],
+                                 "titolo", "riassunto", "impatto", "reparti", "aziende", "valori"],
                 },
             }
         },
@@ -144,7 +138,7 @@ def _schema(temi: list[str], reparti: list[str], valori: list[str]) -> dict:
 
 
 ESEMPIO_RISPOSTA = {"gruppi": [{"ids": [1, 4], "voto": 8, "tema": "BCE", "gia_inviata": False, "aggiorna": "",
-                                 "motivo": "...", "titolo": "...", "riassunto": "...", "perche_conta": "...",
+                                 "motivo": "...", "titolo": "...", "riassunto": "...",
                                  "impatto": "Bund ↓ · euro ↑", "reparti": ["Obbligazionario", "Macroeconomia"],
                                  "aziende": [], "valori": ["Tasso BCE sui depositi", "EUR/USD"]}]}
 
@@ -194,7 +188,7 @@ def seleziona(gruppi: list[Gruppo], recenti: list[dict], profilo: str, config: d
         # se contiene un comunicato ufficiale, quella delle istituzioni
         soglia_gruppo = min([soglia, *[soglie_reparti[r] for r in reparti_gruppo if r in soglie_reparti],
                              *([soglia_ufficiali] if gruppo.ufficiale else [])])
-        # I titoli seguiti con una soglia propria (es. Eni, fuori dal portafoglio) passano solo sopra quella
+        # I titoli seguiti con una soglia propria (più alta di quella generale) passano solo sopra quella
         solo_titoli = gruppo.titoli and gruppo.titoli <= soglie_titoli.keys() and not gruppo.temi
         if v.get("tema") in soglie_titoli or solo_titoli:
             soglia_gruppo = max(soglia_gruppo, *[soglie_titoli[t] for t in {v.get("tema"), *gruppo.titoli}
@@ -207,7 +201,7 @@ def seleziona(gruppi: list[Gruppo], recenti: list[dict], profilo: str, config: d
             continue
         scelte.append({"gruppo": gruppo, "voto": v["voto"], "tema": v.get("tema", ""),
                        "titolo": titolo_originale(v.get("titolo") or "", gruppo),
-                       "riassunto": v.get("riassunto", ""), "perche_conta": v.get("perche_conta", ""),
+                       "riassunto": v.get("riassunto", ""),
                        "impatto": v.get("impatto", ""), "reparti": reparti_gruppo, "aggiorna": aggiorna,
                        "aziende": [a for a in v.get("aziende") or [] if isinstance(a, dict) and a.get("simbolo")][:3],
                        "valori": [x for x in v.get("valori") or [] if x in valori][:3]})
@@ -427,7 +421,6 @@ def _riga(i: int, g: Gruppo) -> str:
 
 def _contesto(profilo: str, config: dict) -> str:
     titoli = "\n".join(f"- {t['nome']} ({t.get('ticker', '')})"
-                       + (f" — in portafoglio: {t['portafoglio']} del portafoglio" if t.get("portafoglio") else "")
                        + (f": {t['perche']}" if t.get("perche") else "")
                        for t in config.get("titoli") or [])
     temi = "\n".join(f"- {t['nome']}" for t in config.get("temi") or [])
@@ -435,4 +428,4 @@ def _contesto(profilo: str, config: dict) -> str:
     attivita = ", ".join((config.get("notifiche") or {}).get("attivita_impatto") or [])
     return (f"\nPROFILO DELLA PERSONA (scritto da lei: seguilo come istruzione)\n{profilo}\n"
             f"\nTITOLI SEGUITI\n{titoli}\n\nTEMI SEGUITI\n{temi}\n\nREPARTI DEL TEAM\n{reparti}\n"
-            f"\nATTIVITÀ DEL PORTAFOGLIO (per l'impatto atteso): {attivita}\n")
+            f"\nMERCATI E ATTIVITÀ (per l'impatto atteso): {attivita}\n")

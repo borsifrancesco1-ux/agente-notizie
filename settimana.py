@@ -1,4 +1,4 @@
-"""Appuntamenti settimanali: riepilogo per il PSP e proposta di modifica al profilo.
+"""Appuntamenti settimanali: riepilogo della settimana e proposta di modifica al profilo.
 
 - Riepilogo (sul canale, e salvato in riepiloghi/ nel repository): i numeri della settimana,
   i dati usciti e le notizie inviate, commentati per reparto, con frasi pronte per il commento
@@ -15,15 +15,14 @@ from datetime import datetime, timedelta
 
 import notifiche
 
-ISTRUZIONI_RIEPILOGO = """Sei l'analista del team WhiteRock, che segue il Portfolio Simulation Project (PSP)
-descritto nel profilo. Scrivi in italiano il riepilogo della settimana appena trascorsa.
+ISTRUZIONI_RIEPILOGO = """Sei l'analista del team WhiteRock, che segue i mercati finanziari come descritto
+nel profilo. Scrivi in italiano il riepilogo della settimana appena trascorsa.
 Usa solo i numeri e i fatti forniti (numeri dei mercati, dati ufficiali usciti, notizie inviate):
 non inventare dati, date o citazioni. Tono da commento di mercato professionale, frasi brevi.
 - "in_sintesi": 3-4 frasi sul quadro della settimana;
-- "reparti": per ciascun reparto del team, 2-4 frasi su cosa è successo e cosa significa per il
-  portafoglio; se per un reparto non c'è nulla di rilevante, dillo in una frase;
-- "da_guardare": 2-3 frasi sugli appuntamenti della prossima settimana più importanti per il PSP;
-- "per_la_presentazione": 2-3 frasi pronte da usare nel commento di mercato della presentazione finale.
+- "reparti": per ciascun reparto del team, 2-4 frasi su cosa è successo e cosa significa per i
+  mercati; se per un reparto non c'è nulla di rilevante, dillo in una frase;
+- "da_guardare": 2-3 frasi sugli appuntamenti della prossima settimana più importanti per i mercati.
 """
 
 ISTRUZIONI_PROPOSTA = """Aiuti a migliorare il profilo che guida un agente di notizie finanziarie.
@@ -51,12 +50,11 @@ def schema_riepilogo(reparti: list[str]) -> tuple[dict, dict]:
                 "properties": {"reparto": {"type": "STRING", "format": "enum", "enum": reparti}, "testo": testo},
                 "required": ["reparto", "testo"]}},
             "da_guardare": testo,
-            "per_la_presentazione": testo,
         },
-        "required": ["in_sintesi", "reparti", "da_guardare", "per_la_presentazione"],
+        "required": ["in_sintesi", "reparti", "da_guardare"],
     }
     esempio = {"in_sintesi": "...", "reparti": [{"reparto": reparti[0] if reparti else "...", "testo": "..."}],
-               "da_guardare": "...", "per_la_presentazione": "..."}
+               "da_guardare": "..."}
     return schema, esempio
 
 
@@ -92,9 +90,9 @@ def componi_riepilogo(risposta: dict, dal: datetime, al: datetime, tabella: str,
     per_reparto = {r.get("reparto"): r.get("testo", "") for r in risposta.get("reparti") or []}
     esc = notifiche.esc
 
-    html = [f"🗓️ <b>Riepilogo della settimana · PSP</b>\n<i>{periodo}</i>",
+    html = [f"🗓️ <b>Riepilogo della settimana</b>\n<i>{periodo}</i>",
             f"<b>In sintesi</b>\n{esc(risposta.get('in_sintesi', ''))}"]
-    md = [f"# Riepilogo della settimana · PSP\n\n*{periodo}*", f"## In sintesi\n\n{risposta.get('in_sintesi', '')}"]
+    md = [f"# Riepilogo della settimana\n\n*{periodo}*", f"## In sintesi\n\n{risposta.get('in_sintesi', '')}"]
     if tabella:
         html.append(f"<b>📈 I numeri della settimana</b>\n<pre>{esc(tabella)}</pre>"
                     + (f"\n<i>{esc(copertura)}</i>" if copertura else "")
@@ -107,9 +105,6 @@ def componi_riepilogo(risposta: dict, dal: datetime, al: datetime, tabella: str,
     if risposta.get("da_guardare"):
         html.append(f"<b>📅 Da guardare la prossima settimana</b>\n{esc(risposta['da_guardare'])}")
         md.append(f"## Da guardare la prossima settimana\n\n{risposta['da_guardare']}")
-    if risposta.get("per_la_presentazione"):
-        html.append(f"<b>🎤 Per la presentazione</b>\n{esc(risposta['per_la_presentazione'])}")
-        md.append(f"## Per la presentazione\n\n{risposta['per_la_presentazione']}")
     return "\n\n".join(html), "\n\n".join(md) + "\n"
 
 
