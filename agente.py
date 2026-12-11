@@ -4,7 +4,7 @@ Uso:
   python agente.py                  un giro di notizie, subito
   python agente.py --automatico     fa quello che prevede l'orario (sezione "orari" di config.yaml):
                                     buongiorno con calendario e riepilogo della notte, dati appena escono,
-                                    notizie ogni due ore, riepilogo della domenica, chiusura, silenzio la notte.
+                                    notizie ogni quattro ore, riepilogo della domenica, chiusura, silenzio la notte.
                                     È il comando di GitHub Actions
   python agente.py --apertura       buongiorno con il calendario del giorno e il riepilogo della notte
   python agente.py --dati           controlla subito se sono usciti dati ufficiali nuovi
@@ -183,43 +183,28 @@ class Giro:
     # ---------- azioni ----------
 
     def notizie(self) -> None:
-        """Un giro di notizie: una notifica per ogni fatto scelto, con i pulsanti di voto.
-        Le novità su un fatto già inviato arrivano come aggiornamento, in risposta al messaggio originale."""
-        scelte = self.scegli(self.opzioni.get("max_per_giro", 5))
+        """Un giro di notizie: un solo messaggio con tutte quelle scelte (al massimo max_per_giro).
+        Le novità su un fatto già inviato compaiono nel messaggio come «Aggiornamento»."""
+        scelte = self.scegli(self.opzioni.get("max_per_giro", 8))
         if scelte is None:
             # senza IA la fascia resta da fare: il giro dell'ora dopo riprova con le stesse notizie
             print("Giro di notizie rimandato all'ora successiva")
             return
-        print(f"Notifiche da inviare: {len(scelte)}")
-        suonato = False  # il telefono suona al massimo una volta per giro, solo per le notizie sopra la soglia
-        for s in scelte:
-            g, originale = s["gruppo"], s.get("aggiorna")
-            rispondi_a = (originale or {}).get("messaggio")
-            mercati = []
-            if (s["voto"] or 0) >= (self.config.get("reazione_mercati") or {}).get("voto_minimo_notizie", 9):
-                mercati = dati.reazione(self.config, "notizie", datetime.now(timezone.utc) - timedelta(hours=1))
-            # prezzo attuale delle società citate e livello di tassi, cambi o materie prime toccati
-            valori = dati.valori_notizia(self.config, s.get("aziende") or [], s.get("valori") or [], self.fuso)
-            if s.get("aziende") or s.get("valori"):
-                print(f"  valori per «{s['titolo'][:50]}»: {s.get('aziende')} {s.get('valori')}")
-            testo = notifiche.componi(s["titolo"], s["riassunto"], s["perche_conta"],
-                                      self.icone.get(s["tema"], ICONA_PREDEFINITA), s["tema"], s["voto"],
-                                      s["reparti"], self.etichetta_perche, s.get("nota", ""),
-                                      s.get("impatto", ""), self.etichetta_impatto, aggiornamento=bool(originale),
-                                      mercati=mercati, valori=valori,
-                                      aggiorna_titolo="" if rispondi_a else (originale or {}).get("titolo", ""))
-            silenzioso = suonato or not s["voto"] or s["voto"] < self.opzioni.get("con_suono_da", 9)
-            id_notifica = chiave(g.principale.link)
-            tastiera = feedback.tastiera(id_notifica, g.fonti())
-            messaggio = self.invia(testo, silenzioso, tastiera, rispondi_a=rispondi_a)
-            if not messaggio:  # es. un link rifiutato come pulsante: riprovo con i link nel testo
-                testo += notifiche.link_testuali(g.fonti())
-                tastiera = feedback.tastiera(id_notifica, g.fonti(), con_link=False)
-                messaggio = self.invia(testo, silenzioso, tastiera, rispondi_a=rispondi_a)
+        print(f"Notizie da inviare: {len(scelte)}")
+        voci = [{"titolo": s["titolo"], "riassunto": s["riassunto"], "impatto": s.get("impatto", ""),
+                 "icona": self.icone.get(s["tema"], ICONA_PREDEFINITA), "reparti": s["reparti"],
+                 "fonti": s["gruppo"].fonti(), "aggiorna_titolo": (s.get("aggiorna") or {}).get("titolo", "")}
+                for s in scelte]
+        ora = f"{self.adesso:%H}:00"
+        testo = notifiche.componi_giro(voci, self.adesso, ora)
+        if testo:
+            # il telefono suona solo se almeno una notizia arriva alla soglia "con_suono_da"
+            silenzioso = not any(s["voto"] and s["voto"] >= self.opzioni.get("con_suono_da", 9) for s in scelte)
+            messaggio = self.invia(testo, silenzioso)
             if messaggio:
-                suonato = suonato or not silenzioso
-                self.registra(s, id_notifica, messaggio)
-                self.invia_iscritti(testo, s["reparti"], silenzioso, tastiera)
+                for s in scelte:
+                    self.registra(s, chiave(s["gruppo"].principale.link), messaggio)
+                self.invia_iscritti_giro(voci, ora, silenzioso)
         self.memoria.giornata["ora_notizie"] = fascia_notizie(self.adesso, self.orari)
 
     def apertura(self) -> None:
@@ -508,6 +493,17 @@ class Giro:
             if (iscritto.get("modo", "subito") == "subito" and chat and str(chat) != str(self.canale)
                     and set(iscritto.get("reparti") or []) & set(reparti)):
                 self.invia(testo, silenzioso, tastiera, chat=chat)
+
+    def invia_iscritti_giro(self, voci: list[dict], ora: str, silenzioso: bool) -> None:
+        """A chi è iscritto in modalità "subito": un messaggio solo con le notizie dei suoi reparti."""
+        for iscritto in self.iscrizioni.values():
+            chat = iscritto.get("chat")
+            if iscritto.get("modo", "subito") != "subito" or not chat or str(chat) == str(self.canale):
+                continue
+            mie = [v for v in voci if set(iscritto.get("reparti") or []) & set(v["reparti"])]
+            testo = notifiche.componi_giro(mie, self.adesso, ora)
+            if testo:
+                self.invia(testo, silenzioso, chat=chat)
 
     def invia(self, testo: str, silenzioso: bool = False, tastiera: dict | None = None,
               privato: bool = False, rispondi_a: int | None = None, chat: str | int | None = None) -> int:

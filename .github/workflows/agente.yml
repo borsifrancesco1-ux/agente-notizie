@@ -1,6 +1,6 @@
 # Fa girare l'agente sui server di GitHub, anche a computer spento.
 # L'orologio principale è il Worker di Cloudflare (ogni ora); gli orari qui sotto sono la riserva.
-# È lo script a decidere cosa fare in base all'ora italiana (buongiorno alle 7:30, notizie ogni due ore
+# È lo script a decidere cosa fare in base all'ora italiana (buongiorno alle 7:30, notizie ogni quattro ore
 # dalle 8 alle 22, dati appena escono, chiusura alle 22, silenzio la notte), così il cambio dell'ora
 # legale non richiede modifiche. Il giro resta ogni ora per controllare i dati ufficiali. Orari in config.yaml.
 #

@@ -51,9 +51,9 @@ ia:
 orari:
   fuso_orario: Europe/Rome
   apertura: "07:30"        # buongiorno con il calendario del giorno e il riepilogo della notte
-  prima_notizia: "08:00"   # da qui un giro di notizie ogni "ogni_ore" ore (8, 10, 12... 22)...
+  prima_notizia: "08:00"   # da qui un messaggio di notizie ogni "ogni_ore" ore (8, 12, 16, 20)...
   ultima_notizia: "22:00"  # ...fino a qui; poi il messaggio di chiusura e silenzio fino all'apertura
-  ogni_ore: 2              # 1 = un giro di notizie ogni ora; i dati ufficiali si controllano comunque ogni ora
+  ogni_ore: 4              # 1 = un giro di notizie ogni ora; i dati ufficiali si controllano comunque ogni ora
   max_riepilogo_notte: 5   # notizie al massimo nel riepilogo della notte
   # Riepilogo settimanale per il PSP sul canale, e proposta di modifica al profilo nella tua chat
   riepilogo_settimanale: {giorno: domenica, ora: "18:00"}
@@ -72,7 +72,7 @@ calendario:
     - {data: "2026-12-17", ora: "14:15", descrizione: "BCE: decisione sui tassi e proiezioni (conferenza stampa alle 14:45)"}
 
 notifiche:
-  max_per_giro: 4        # tetto di notifiche per ogni giro (con un giro ogni 2 ore: al massimo 32 al giorno)
+  max_per_giro: 8        # notizie al massimo nel messaggio di ogni giro (un giro ogni 4 ore: al massimo 32 al giorno)
   # di cui al massimo queste su singole aziende (titoli seguiti), per lasciare spazio a mercati, macro
   # e cambi; i fatti da 9-10 passano sempre, e se mancano altre notizie i posti liberi tornano alle aziende
   max_aziende_per_giro: 2
