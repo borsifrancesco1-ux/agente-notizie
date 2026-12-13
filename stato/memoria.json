@@ -1,27 +1,5 @@
 {
  "valutate": {
-  "cd1ed62552b2c9eb": "2026-11-29T07:03:13+00:00",
-  "fa13264356db56ae": "2026-11-29T07:03:13+00:00",
-  "4ac79fe632334b4b": "2026-11-29T07:03:13+00:00",
-  "8acafbe4f40501ab": "2026-11-29T07:03:13+00:00",
-  "4a5dec1b06966d25": "2026-11-29T07:03:13+00:00",
-  "62d31c8933423d93": "2026-11-29T07:03:13+00:00",
-  "e9e88b116cdb4c1a": "2026-11-29T07:03:13+00:00",
-  "ed317f7fbcfcd59e": "2026-11-29T07:03:13+00:00",
-  "cc7320d0ae1b235c": "2026-11-29T07:03:13+00:00",
-  "4d19051456390148": "2026-11-29T07:03:13+00:00",
-  "2537ab6010a5afa2": "2026-11-29T07:03:13+00:00",
-  "953b6e7a5038a65e": "2026-11-29T07:03:13+00:00",
-  "43614c302e4127a9": "2026-11-29T07:03:13+00:00",
-  "32c4eff5e7d7ace2": "2026-11-29T07:03:13+00:00",
-  "a920f5bffd2cba5c": "2026-11-29T07:03:13+00:00",
-  "08b49d9248ec5264": "2026-11-29T07:03:13+00:00",
-  "7671bf2e125e078f": "2026-11-29T07:03:13+00:00",
-  "a31ce7c382ce289f": "2026-11-29T07:03:13+00:00",
-  "51add0c3556fa97c": "2026-11-29T07:03:13+00:00",
-  "04b098f8d1839641": "2026-11-29T07:03:13+00:00",
-  "bcc73032dd0b16de": "2026-11-29T07:03:13+00:00",
-  "fd9a98be7b651223": "2026-11-29T07:03:13+00:00",
   "016f5217f31c2b51": "2026-11-29T09:03:11+00:00",
   "c9a87013b57711ec": "2026-11-29T09:03:11+00:00",
   "62131624316632bd": "2026-11-29T09:03:11+00:00",
@@ -16771,55 +16749,6 @@
    "voti": {
     "a8dfe03fd20a": 1
    }
-  },
-  {
-   "id": "08b49d9248ec5264",
-   "titolo": "OPEC+ To Review Global Oil Market And Production Strategy For 2027",
-   "tema": "Energia e materie prime",
-   "reparti": [
-    "Macroeconomia",
-    "Geopolitica",
-    "Risk management"
-   ],
-   "impronta": [
-    "2027",
-    "global",
-    "market",
-    "oil",
-    "opec",
-    "production",
-    "review",
-    "strategy"
-   ],
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOV0NFcFlTakJ0czBmancyUFZQeDJHdnh2cjVpVGN4MkE2Mi1RTkZWNHNNbm5kOFNvT3paT2drbENta041VklDeXpzblFoTnczVWFZai1KWkh2Yk1lR3dXbHphMFZINENPeWJzRlBjT0txRzk2YXN6LUh2c3VkR3hSRkZpZjViZU9PRE5xdS1na29ycE1fVmdvZzBnVQ?oc=5",
-   "quando": "2026-11-29T07:03:14+00:00",
-   "messaggio": 1633,
-   "riassunto": "I ministri dell'OPEC+ sono riuniti per riesaminare il mercato petrolifero globale e definire la strategia di produzione per il 2027. Nel frattempo, l'Iraq ha avanzato la richiesta di ottenere una quota di produzione di petrolio più elevata. Le decisioni arrivano in un contesto di tensioni geopolitic"
-  },
-  {
-   "id": "4ac79fe632334b4b",
-   "titolo": "South Korea Stock Rescue Fund May Double as Talks Said to Begin",
-   "tema": "Cina ed economie emergenti",
-   "reparti": [
-    "Azionario",
-    "Obbligazionario",
-    "Macroeconomia"
-   ],
-   "impronta": [
-    "begin",
-    "double",
-    "fund",
-    "korea",
-    "may",
-    "rescue",
-    "south",
-    "stock",
-    "talks"
-   ],
-   "link": "https://www.bloomberg.com/news/articles/2026-11-29/south-korea-stock-rescue-fund-may-double-as-talks-said-to-begin",
-   "quando": "2026-11-29T07:03:15+00:00",
-   "messaggio": 1634,
-   "riassunto": "Il fondo di salvataggio azionario della Corea del Sud potrebbe raddoppiare raggiungendo circa 20.000 miliardi di won (15 miliardi di dollari). L'iniziativa arriva mentre l'industria finanziaria valuta un aumento dei propri impegni in vista dei colloqui con le autorità di regolamentazione. La mossa m"
   },
   {
    "id": "7b88d293880177a1",
