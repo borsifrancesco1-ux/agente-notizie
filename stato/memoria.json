@@ -1,29 +1,5 @@
 {
  "valutate": {
-  "3ae36193eb00b1eb": "2026-12-05T07:03:13+00:00",
-  "e4556bb9bf2db7bd": "2026-12-05T07:03:13+00:00",
-  "391f63ec4c267dea": "2026-12-05T07:03:13+00:00",
-  "8933797e9dc64224": "2026-12-05T07:03:13+00:00",
-  "17da38a0f1370039": "2026-12-05T07:03:13+00:00",
-  "8e00b2f9e75e2f94": "2026-12-05T07:03:13+00:00",
-  "5f799b2773f4dd4b": "2026-12-05T07:03:13+00:00",
-  "68b8fac1a2aab8f7": "2026-12-05T07:03:13+00:00",
-  "5ba2d73bef1c1d07": "2026-12-05T07:03:13+00:00",
-  "85ae3e2ade105df6": "2026-12-05T07:03:13+00:00",
-  "9751564dddbf3497": "2026-12-05T07:03:13+00:00",
-  "3d77069ca4f5ebca": "2026-12-05T07:03:13+00:00",
-  "b69037cd621aea97": "2026-12-05T07:03:13+00:00",
-  "24507d629ea96307": "2026-12-05T07:03:13+00:00",
-  "fe429e95116b4745": "2026-12-05T07:03:13+00:00",
-  "ecd150ede4c46122": "2026-12-05T07:03:13+00:00",
-  "80a58b78a750c7d4": "2026-12-05T07:03:13+00:00",
-  "1a2978ec2c2cb7ed": "2026-12-05T07:03:13+00:00",
-  "19d43d7a091d7793": "2026-12-05T07:03:13+00:00",
-  "cf49cb3925d437a5": "2026-12-05T07:03:13+00:00",
-  "516d9eaee4fb05e3": "2026-12-05T07:03:13+00:00",
-  "f72f2c7b5c6ff0d6": "2026-12-05T07:03:13+00:00",
-  "52ab1cd2013ad5e4": "2026-12-05T07:03:13+00:00",
-  "b4b74cb019730e37": "2026-12-05T07:03:13+00:00",
   "36a0ca3b3127b678": "2026-12-05T09:03:25+00:00",
   "58ae295dfd363f39": "2026-12-05T09:03:25+00:00",
   "3f83cf2e20e880e4": "2026-12-05T09:03:25+00:00",
@@ -14272,55 +14248,6 @@
    "voti": {
     "a8dfe03fd20a": 1
    }
-  },
-  {
-   "id": "19d43d7a091d7793",
-   "titolo": "FTSE barely changed ahead of three key central bank meetings",
-   "tema": "Fed",
-   "reparti": [
-    "Macroeconomia",
-    "Obbligazionario",
-    "Azionario"
-   ],
-   "impronta": [
-    "ahead",
-    "bank",
-    "barely",
-    "central",
-    "changed",
-    "ftse",
-    "key",
-    "meetings",
-    "three"
-   ],
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPQTJQbDREUkRWSHNsNmpPdXNjMlRfODZkMW1odlJuTUZzMFR5YS1FdzgwU2UxY1dPOXluTnNUUGcxV1JCQVUzUW5sSmdEZ043Y1BzeTVrOXlyMzNtaGplSEt4R2lFbDBEOElXdkRlZ2V2UXdGdVdXX2RsUEFobzlkc1RYb0RfSTZOUHQ2bnBEbUJlNk9WcnM4X0prNmxGYmZDQlJ6Q0l4Zw?oc=5",
-   "quando": "2026-12-05T07:03:14+00:00",
-   "messaggio": 1797,
-   "riassunto": "I mercati azionari restano prudenti in attesa delle imminenti decisioni di politica monetaria di tre banche centrali chiave, tra cui Federal Reserve e BCE. Gli analisti segnalano aspettative diffuse di nuovi aumenti dei tassi di interesse per frenare l'inflazione persistente. Tale scenario continua "
-  },
-  {
-   "id": "24507d629ea96307",
-   "titolo": "World petrol body OPEC under strain as Iraq considers withdrawing",
-   "tema": "Energia e materie prime",
-   "reparti": [
-    "Geopolitica",
-    "Macroeconomia"
-   ],
-   "impronta": [
-    "body",
-    "considers",
-    "iraq",
-    "opec",
-    "petrol",
-    "strain",
-    "under",
-    "withdrawing",
-    "world"
-   ],
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOSEpScklNT0dmMEIyWWQ5WngzaHl2Smx5Q29Xd0szbmljanh5eW5iRk5qeWVlUzJYQ2hBUDFvYTQxTXg4dlNjdVQ3ejFwUWJPRW1aTUVoR3lweEtPNldwT1BEcE1VdFFQT2pUQXA1amRRUWV3bm5jaHV1Tm9DeHJVY3lsNTIxNTQ1WVlva3lVZm5ib0ZuU1FOWFo5T092WjlzY0h6dA?oc=5",
-   "quando": "2026-12-05T07:03:15+00:00",
-   "messaggio": 1798,
-   "riassunto": "L'organizzazione petrolifera OPEC si trova ad affrontare nuove tensioni interne a causa dell'ipotesi di ritiro avanzata dall'Iraq. Questa situazione di incertezza geopolitica e gestionale mette a rischio la coesione del cartello e la stabilità delle quote di produzione concordate. Gli operatori moni"
   },
   {
    "id": "89651d5f8d066458",
