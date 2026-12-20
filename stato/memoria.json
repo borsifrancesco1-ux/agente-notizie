@@ -13284,7 +13284,42 @@
   "67717f0f9ceae9f8": "2026-12-20T06:32:27+00:00",
   "335b35920106291d": "2026-12-20T06:32:27+00:00",
   "6870056f07d1c77c": "2026-12-20T06:32:27+00:00",
-  "59eda480b0095ce5": "2026-12-20T06:32:27+00:00"
+  "59eda480b0095ce5": "2026-12-20T06:32:27+00:00",
+  "ce257c7cc9d35a46": "2026-12-20T07:02:55+00:00",
+  "6841bff75c3f5f2f": "2026-12-20T07:02:55+00:00",
+  "a0cd70b5d1bc5a46": "2026-12-20T07:02:55+00:00",
+  "73c63769222f429d": "2026-12-20T07:02:55+00:00",
+  "b08049579cc30672": "2026-12-20T07:02:55+00:00",
+  "713bf1d2c919e1c1": "2026-12-20T07:02:55+00:00",
+  "51108688bcc27ac0": "2026-12-20T07:02:55+00:00",
+  "8fc4fd36e4389347": "2026-12-20T07:02:55+00:00",
+  "89f7a35018da46dc": "2026-12-20T07:02:55+00:00",
+  "89fe3fe187b582a7": "2026-12-20T07:02:55+00:00",
+  "a6be216d6717e268": "2026-12-20T07:02:55+00:00",
+  "0d7ea9ed4d5a6d4e": "2026-12-20T07:02:55+00:00",
+  "3afecc8a84b3bbed": "2026-12-20T07:02:55+00:00",
+  "c9ad3d24e5287f3c": "2026-12-20T07:02:55+00:00",
+  "ddb1d04dc17e87d5": "2026-12-20T07:02:55+00:00",
+  "21c8485130653b16": "2026-12-20T07:02:55+00:00",
+  "f718589c0bd8a591": "2026-12-20T07:02:55+00:00",
+  "48ba5302e32b4bf7": "2026-12-20T07:02:55+00:00",
+  "eb8679833d78aa47": "2026-12-20T07:02:55+00:00",
+  "da55ed5fa89408ed": "2026-12-20T07:02:55+00:00",
+  "f63d74dbf7e5bacb": "2026-12-20T07:02:55+00:00",
+  "660bb20bd0fd515b": "2026-12-20T07:02:55+00:00",
+  "ce424efc5b0c62e0": "2026-12-20T07:02:55+00:00",
+  "757c36b3d6793eea": "2026-12-20T07:02:55+00:00",
+  "71401c21e621f2d0": "2026-12-20T07:02:55+00:00",
+  "93517c028123081d": "2026-12-20T07:02:55+00:00",
+  "5693b89905f70a3a": "2026-12-20T07:02:55+00:00",
+  "bf7a1ffb82613bbc": "2026-12-20T07:02:55+00:00",
+  "480b8a0acf54ce22": "2026-12-20T07:02:55+00:00",
+  "0ee9bdf6046bbbe9": "2026-12-20T07:02:55+00:00",
+  "fef5c3f51c5dc265": "2026-12-20T07:02:55+00:00",
+  "dc9089403103e27c": "2026-12-20T07:02:55+00:00",
+  "d032d81866d17667": "2026-12-20T07:02:55+00:00",
+  "97f2048b5e9235a8": "2026-12-20T07:02:55+00:00",
+  "323014ca40fa8fe1": "2026-12-20T07:02:55+00:00"
  },
  "inviate": [
   {
@@ -22609,12 +22644,58 @@
    "link": "https://www.bloomberg.com/news/articles/2026-12-20/china-plans-more-proactive-fiscal-policy-for-2027-cctv-says",
    "quando": "2026-12-20T06:33:13+00:00",
    "riassunto": "Pechino adotterà una politica fiscale più proattiva nel corso del 2027, puntando a incrementare il sostegno all'economia. Secondo quanto riferito da funzionari governativi, l'approccio includerà anche la promozione di modesti aumenti dei prezzi e un apprezzamento ordinato dello yuan a beneficio del "
+  },
+  {
+   "id": "bf7a1ffb82613bbc",
+   "titolo": "Chile Halts Anglo American’s Los Bronces Copper Mine for 10 Days",
+   "tema": "Energia e materie prime",
+   "reparti": [
+    "Obbligazionario",
+    "Azionario",
+    "Risk management"
+   ],
+   "impronta": [
+    "american",
+    "anglo",
+    "bronces",
+    "chile",
+    "copper",
+    "days",
+    "halts",
+    "los",
+    "mine"
+   ],
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPY0NzUkZkb2hPUnk0cUkxdVNmZVEwaGtqTmxtR01qQkhSNXJkU0JLaTZGNDgyQi1lYkF1TVUtNy1CbHJSZzB5bTNFNVBkLTV3MHdfc2hKNkZsYUlLb3hhWjZ0SVpDc0ZLZ1pKNXlIZ3ZsVXhRQmhmY0dZeU5KNXlQb21wTGtydzNFV2Y1MUxmRS16RUNPNTZabVJueXE?oc=5",
+   "quando": "2026-12-20T07:02:55+00:00",
+   "messaggio": 2031,
+   "riassunto": "L'autorità ambientale cilena ha ordinato la sospensione temporanea per 10 giorni delle attività della miniera di rame Los Bronces di Anglo American. Il provvedimento fa seguito a un recente incidente e minaccia la catena di approvvigionamento globale del metallo rosso. I mercati monitorano l'impatto"
+  },
+  {
+   "id": "323014ca40fa8fe1",
+   "titolo": "EUR/USD Meltdown Hits 7 Weeks, 14 of past 15 as Bid Disappears",
+   "tema": "Cambi e costo della copertura",
+   "reparti": [
+    "Copertura",
+    "Macroeconomia"
+   ],
+   "impronta": [
+    "bid",
+    "disappears",
+    "eur",
+    "hits",
+    "meltdown",
+    "past",
+    "usd",
+    "weeks"
+   ],
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOTEx2TlhqNEt6cndyQlkyY0l2UjVKVlk1X1Bja2RaNW5aMDVRaU9YMGgwYkRCVERLTHgycjVKQ20ydUdrTWw2LUtfOWNGb2dYa2dvY3libEVCLWp5b20xbXh4TFlHZkVNdU56ckY4cDFYS3BVRTcwalVjUFIyVl9QbzFGN01TX0hrNjR5LVpuV1FFWENXT2xWXzVZWUR6SkhMYWNkbXAtNmRSdk9k?oc=5",
+   "quando": "2026-12-20T07:02:55+00:00",
+   "messaggio": 2031,
+   "riassunto": "Il tasso di cambio EUR/USD ha registrato un'ulteriore pesante flessione, toccando minimi pluri settimanali a causa della scarsità di acquirenti e del sentiment di mercato avverso. La divergenza di politica monetaria e la forza del dollaro continuano a penalizzare la moneta unica. Gli operatori valut"
   }
  ],
  "feed_guasti": {},
- "feed_limitati": {
-  "Google News EN · emerging market currencies": 1
- },
+ "feed_limitati": {},
  "offset_telegram": 146280066,
  "richieste_ia": {
   "2026-12-06": 10,
@@ -22630,13 +22711,13 @@
   "2026-12-16": 15,
   "2026-12-17": 8,
   "2026-12-18": 9,
-  "2026-12-19": 4
+  "2026-12-19": 5
  },
  "avviso_quota": "",
  "giri_senza_ia": 0,
  "avviso_ia": "2026-12-10",
  "giornata": {
-  "ora_notizie": "2026-12-19 20",
+  "ora_notizie": "2026-12-20 08",
   "chiusura": "2026-12-19",
   "apertura": "2026-12-20",
   "settimanale": "2026-W50"
