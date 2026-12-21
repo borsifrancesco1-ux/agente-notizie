@@ -21929,7 +21929,9 @@
   }
  ],
  "feed_guasti": {},
- "feed_limitati": {},
+ "feed_limitati": {
+  "Google News EN · Treasury yields term premium": 1
+ },
  "offset_telegram": 146280066,
  "richieste_ia": {
   "2026-12-07": 26,
@@ -21946,10 +21948,10 @@
   "2026-12-18": 9,
   "2026-12-19": 5,
   "2026-12-20": 8,
-  "2026-12-21": 1
+  "2026-12-21": 7
  },
  "avviso_quota": "",
- "giri_senza_ia": 0,
+ "giri_senza_ia": 1,
  "avviso_ia": "2026-12-10",
  "giornata": {
   "ora_notizie": "2026-12-21 12",
