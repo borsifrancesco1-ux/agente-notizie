@@ -12088,7 +12088,33 @@
   "d7771c2a5036e2cc": "2026-12-23T06:32:16+00:00",
   "7840166c3b58ee25": "2026-12-23T06:32:16+00:00",
   "fe1aa31d800936ed": "2026-12-23T06:32:16+00:00",
-  "92beea57ffb83c8a": "2026-12-23T06:32:16+00:00"
+  "92beea57ffb83c8a": "2026-12-23T06:32:16+00:00",
+  "a4fbf98c43e93dba": "2026-12-23T07:03:00+00:00",
+  "8b6dae5c6a62353b": "2026-12-23T07:03:00+00:00",
+  "0760abf46d89d43e": "2026-12-23T07:03:00+00:00",
+  "e496f9b7b23065da": "2026-12-23T07:03:00+00:00",
+  "ef098dde83a18745": "2026-12-23T07:03:00+00:00",
+  "d482f07cbaf8e908": "2026-12-23T07:03:00+00:00",
+  "c5bcc25d7e669224": "2026-12-23T07:03:00+00:00",
+  "dd1e413f995fc004": "2026-12-23T07:03:00+00:00",
+  "043d3638fd447805": "2026-12-23T07:03:00+00:00",
+  "26f0fdfcd7a537ae": "2026-12-23T07:03:00+00:00",
+  "594e6e883d51d9b5": "2026-12-23T07:03:00+00:00",
+  "7c32109a827fa3f1": "2026-12-23T07:03:00+00:00",
+  "7be44a059268d57b": "2026-12-23T07:03:00+00:00",
+  "2a40a7cbdd0702f1": "2026-12-23T07:03:00+00:00",
+  "4028f766c5758ec7": "2026-12-23T07:03:00+00:00",
+  "52a4429ae2a69c5f": "2026-12-23T07:03:00+00:00",
+  "6c9e716ef484d286": "2026-12-23T07:03:00+00:00",
+  "8af2acd90258fc63": "2026-12-23T07:03:00+00:00",
+  "ed18d8daaecaf3dc": "2026-12-23T07:03:00+00:00",
+  "4ead13ba246d14a8": "2026-12-23T07:03:00+00:00",
+  "ed9d6bdbe8eadc93": "2026-12-23T07:03:00+00:00",
+  "87d614d584603765": "2026-12-23T07:03:00+00:00",
+  "9c1989cbc80829a4": "2026-12-23T07:03:00+00:00",
+  "20575f7ee3e7c26b": "2026-12-23T07:03:00+00:00",
+  "c0c77c113c6702a0": "2026-12-23T07:03:00+00:00",
+  "49ba9244eedd9b5a": "2026-12-23T07:03:00+00:00"
  },
  "inviate": [
   {
@@ -20913,10 +20939,129 @@
    "link": "https://it.investing.com/news/economy-news/il-giappone-svela-un-budget-record-di-151700-miliardi-di-yen-per-il-2027-3697685",
    "quando": "2026-12-23T06:34:38+00:00",
    "riassunto": "Il primo ministro giapponese ha presentato ufficialmente il bilancio iniziale per il prossimo anno fiscale, che supera la soglia record di 150.000 miliardi di yen per sostenere l'ambiziosa agenda politica del governo. Nonostante la massiccia spesa pubblica pianificata, l'esecutivo punta a mantenere "
+  },
+  {
+   "id": "7be44a059268d57b",
+   "titolo": "Oil prices fall after Trump says no immediate plan on Iran",
+   "tema": "Energia e materie prime",
+   "reparti": [
+    "Geopolitica",
+    "Macroeconomia"
+   ],
+   "impronta": [
+    "fall",
+    "immediate",
+    "iran",
+    "oil",
+    "plan",
+    "prices",
+    "trump"
+   ],
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOSm03RGZUdlRybC1fcC0tMmJPMzc4eTBkN1o5NFFWMlpXUHZKdncxQXdCcDRXWldyM2NkNmJjMFVPcmVCU0hhV1B5N09FNTFlOFpZZWtDcVFVTElDRGx4WGVaajZwcFFhYld3VG92TEVWblFfM2xNMUw1VURsVVQyYTNBc2p1ZmViMHlFY0ZCbXMzajZuNl9fU0lPWlFwQzNJaVdFMzkwc2xxbEN3d0JYRGE5dw?oc=5",
+   "quando": "2026-12-23T07:03:00+00:00",
+   "messaggio": 2052,
+   "riassunto": "I prezzi del petrolio registrano una marcata flessione dopo che il presidente Donald Trump ha dichiarato di non avere piani immediati di intervento militare o azioni dirette contro l'Iran. Questa distensione temporanea allenta i timori di un imminente shock dell'offerta energetica nello Stretto di H"
+  },
+  {
+   "id": "043d3638fd447805",
+   "titolo": "Tencent, Alibaba gain on reports of potential $22 bln Intel AI chip deal",
+   "tema": "Borse, valutazioni e utili",
+   "reparti": [
+    "Azionario",
+    "Geopolitica"
+   ],
+   "impronta": [
+    "alibaba",
+    "bln",
+    "chip",
+    "deal",
+    "gain",
+    "intel",
+    "potential",
+    "reports",
+    "tencent"
+   ],
+   "link": "https://www.investing.com/news/stock-market-news/tencent-alibaba-gain-on-reports-of-potential-22-bln-intel-ai-chip-deal-5101971",
+   "quando": "2026-12-23T07:03:00+00:00",
+   "messaggio": 2052,
+   "riassunto": "Le azioni dei colossi tecnologici cinesi Tencent e Alibaba registrano un forte rialzo sulla scia di indiscrezioni di stampa relative a un potenziale accordo da 22 miliardi di dollari per la fornitura di chip per l'intelligenza artificiale di Intel. L'operazione darebbe nuovo slancio agli investiment"
+  },
+  {
+   "id": "a4fbf98c43e93dba",
+   "titolo": "Euro-dollaro: il cambio si aggrappa a quota 1,0660",
+   "tema": "Cambi e costo della copertura",
+   "reparti": [
+    "Copertura",
+    "Macroeconomia"
+   ],
+   "impronta": [
+    "0660",
+    "aggrappa",
+    "cambio",
+    "dollaro",
+    "euro",
+    "quota"
+   ],
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQVTNNbTl4cGNMNXZHbHh0dVJVY1RnOE9iekZvQ2NSQkw0UV93WmFnRHFqN3lQSHV5eFhYSVFjZFI2eFBDUVd4Z0pQMVRDZDNjRnVqTkJlQ3BiWlVxVkJOXzRVMFh5emhQQWJuSmprVDV2MmF6bEtsUUw5N2wtaGg1cENPWU56RXE5cUZ4QV85Qk5JT2VoQW5kVWp5cGlQSWxYeGx5UGJyY3c1THRXakxnbEIyVzJ5NVp1M1E?oc=5",
+   "quando": "2026-12-23T07:03:00+00:00",
+   "messaggio": 2052,
+   "riassunto": "Il cambio euro-dollaro si mantiene in area 1,0650-1,0660, aggrappandosi ai livelli di supporto in una fase di attesa per i mercati valutari. Gli operatori monitorano la tenuta dei minimi recenti e guardano alle prossime indicazioni macroeconomiche dagli Stati Uniti. Il dollaro resta sostenuto dai di"
+  },
+  {
+   "id": "4ead13ba246d14a8",
+   "titolo": "CoreWeave debt protection costs ease for fifth day; Nvidia CDS spread widens after S&P rating...",
+   "tema": "Rating e merito di credito",
+   "reparti": [
+    "Risk management",
+    "Obbligazionario"
+   ],
+   "impronta": [
+    "cds",
+    "coreweave",
+    "costs",
+    "day",
+    "debt",
+    "ease",
+    "fifth",
+    "nvidia",
+    "protection",
+    "rating",
+    "spread",
+    "widens"
+   ],
+   "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNTjk1Zm1vcTl1bDBITTQ1SXdGNEx3cUVQVERJTXdlc3EwaUNER2JCaEl3OWwxMnRMSWxxbWNraXdOUkhtYmxtS01fbGc0QlQ2dVBfNUlWcTl6d0JHZEFQcUllV1ZLNXZsdENIU016YXhULUdnY2FPNVJFYnVsYUtjMHBFSU1OM1ZYUDZsT01ZLU14czlHQ2twd0ZZbjdGeGN6cjdxWXRnUk1SbmNZaTh3R0JoM3p6cm5vOGFrQTlOdGVpRHVuZ3FpTkJNUDBSeUVWQmRWOTl0T3MwNGRzZ2tBZmJRQ20wNjZLbGQ0OXZqc0dNSUZEOEw1TWFnb9IBgAJBVV95cUxQR1FQWHk2NGlKNE01NHRaUGxvV0RfLUVxVTVnVE9HZFdhazZ0UVFEQ2V2VVFRMVkzVjZ1MjBKY0xqajBPRFhQUWJRNkJ0UlhxenZmdEU5N20tcGxONV9oOGNFQVFiYm1TS3FiMTB0dmdNTUhkbURxaThRRmI0d0pXb09YT3lFamJORWw0RzJfZGozTGdQUTJMWGtYOUZJV2luRGxKNGxuSnljanBsUWhwS3VBSEJYaGRSVkpQVUVZeGdVLVM3YWszeGlIVzVGRGdTQUNUSHpnODIzTUk1cHg3ODRQb3cwM2F0WjBOMHhMYmdmeUlEVDlaRkgweS03WnJN?oc=5",
+   "quando": "2026-12-23T07:03:00+00:00",
+   "messaggio": 2052,
+   "riassunto": "Gli spread dei credit default swap di Nvidia continuano ad allargarsi in seguito al recente taglio di rating di un notch deciso da S&P Global Ratings per violazioni dei controlli sulle esportazioni. Nel frattempo, i costi di protezione del debito per la società di cloud computing CoreWeave registran"
+  },
+  {
+   "id": "9c1989cbc80829a4",
+   "titolo": "Rupee falls 12 paise to 92.91 against dollar: What is weighing on the Indian currency",
+   "tema": "Debito emergente e rischio Paese",
+   "reparti": [
+    "Copertura",
+    "Obbligazionario"
+   ],
+   "impronta": [
+    "against",
+    "currency",
+    "dollar",
+    "falls",
+    "indian",
+    "paise",
+    "rupee",
+    "weighing"
+   ],
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE85VkdRbmdWcl95MUZiT0JlbmZBNGVsNmFpbWgzRFBuOHB3NS1OZVg3THlSTEhQakZrU2k3aXFxQW1CVWtfOU54aXVRZEdET3o5Yy11bG1kNl9fejdIMncxTDIwZG45T3M?oc=5",
+   "quando": "2026-12-23T07:03:00+00:00",
+   "messaggio": 2052,
+   "riassunto": "La rupia indiana prosegue la sua fase di deprezzamento, cedendo ulteriori 12 paisa e scambiando in area 92,91 contro il dollaro statunitense. La pressione ribassista sulla valuta è alimentata dal recente e sostenuto rincaro delle materie prime energetiche, che peggiorano le prospettive di deficit co"
   }
  ],
  "feed_guasti": {},
- "feed_limitati": {},
+ "feed_limitati": {
+  "Google News EN · tariffs trade war": 1
+ },
  "offset_telegram": 146280066,
  "richieste_ia": {
   "2026-12-09": 18,
@@ -20932,13 +21077,13 @@
   "2026-12-19": 5,
   "2026-12-20": 8,
   "2026-12-21": 20,
-  "2026-12-22": 9
+  "2026-12-22": 10
  },
  "avviso_quota": "",
  "giri_senza_ia": 0,
  "avviso_ia": "2026-12-21",
  "giornata": {
-  "ora_notizie": "2026-12-22 20",
+  "ora_notizie": "2026-12-23 08",
   "chiusura": "2026-12-22",
   "apertura": "2026-12-23",
   "settimanale": "2026-W51"
