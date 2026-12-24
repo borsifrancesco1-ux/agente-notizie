@@ -11345,7 +11345,35 @@
   "892efffcff88f94e": "2026-12-24T06:32:21+00:00",
   "2d2e6c8d77b1e8db": "2026-12-24T06:32:21+00:00",
   "2a89239b8daa9c88": "2026-12-24T06:32:21+00:00",
-  "651dfd2d29e07312": "2026-12-24T06:32:21+00:00"
+  "651dfd2d29e07312": "2026-12-24T06:32:21+00:00",
+  "a936c6afd8917d39": "2026-12-24T07:02:32+00:00",
+  "b198838c7095cf1a": "2026-12-24T07:02:32+00:00",
+  "a31bdece4e3f90c1": "2026-12-24T07:02:32+00:00",
+  "0a37d80700af6085": "2026-12-24T07:02:32+00:00",
+  "3bf9d5e6fea06952": "2026-12-24T07:02:32+00:00",
+  "a89419e95f917483": "2026-12-24T07:02:32+00:00",
+  "c1214f857f65d134": "2026-12-24T07:02:32+00:00",
+  "fe2112adb2c979bc": "2026-12-24T07:02:32+00:00",
+  "1376ec2786ec1c78": "2026-12-24T07:02:32+00:00",
+  "0e664ed53f27c3c7": "2026-12-24T07:02:32+00:00",
+  "0d5f108480c44f8e": "2026-12-24T07:02:32+00:00",
+  "b2fced24ffb95733": "2026-12-24T07:02:32+00:00",
+  "5cfe327688852b62": "2026-12-24T07:02:32+00:00",
+  "b52c9b7535abbd70": "2026-12-24T07:02:32+00:00",
+  "edd12cc8fc724767": "2026-12-24T07:02:32+00:00",
+  "7166bdb8a332af8f": "2026-12-24T07:02:32+00:00",
+  "c2d6ed9a4bbc6785": "2026-12-24T07:02:32+00:00",
+  "7024cfb7f8d55560": "2026-12-24T07:02:32+00:00",
+  "82071ba7e0737c87": "2026-12-24T07:02:32+00:00",
+  "b4d7689872372981": "2026-12-24T07:02:32+00:00",
+  "bfc02c1acd7d5bec": "2026-12-24T07:02:32+00:00",
+  "cd7dbc5b722de427": "2026-12-24T07:02:32+00:00",
+  "05c3c09213e99498": "2026-12-24T07:02:32+00:00",
+  "e1d1de50029020d6": "2026-12-24T07:02:32+00:00",
+  "786c1fac1c6e3f3f": "2026-12-24T07:02:32+00:00",
+  "ccabd5a3bd927d8e": "2026-12-24T07:02:32+00:00",
+  "d7aebedc31550541": "2026-12-24T07:02:32+00:00",
+  "197e2f92b37320f1": "2026-12-24T07:02:32+00:00"
  },
  "inviate": [
   {
@@ -19874,12 +19902,34 @@
    "link": "https://www.investing.com/news/economy-news/boj-chief-highlights-ai-as-key-factor-affecting-ratehike-pace-timing-5103653",
    "quando": "2026-12-24T06:33:52+00:00",
    "riassunto": "Il governatore della Bank of Japan Kazuo Ueda ha identificato il boom globale dell'intelligenza artificiale come un elemento centrale per decidere la tempistica e il ritmo dei prossimi aumenti dei tassi di interesse. L'impatto tecnologico sulla crescita economica e sulla dinamica dei prezzi interni "
+  },
+  {
+   "id": "fe2112adb2c979bc",
+   "titolo": "Nissan Credit Outlook Brightens on Reported Honda, Toyota Ties",
+   "tema": "Obbligazioni societarie e default",
+   "reparti": [
+    "Obbligazionario",
+    "Azionario",
+    "Risk management"
+   ],
+   "impronta": [
+    "brightens",
+    "credit",
+    "honda",
+    "nissan",
+    "outlook",
+    "reported",
+    "ties",
+    "toyota"
+   ],
+   "link": "https://www.bloomberg.com/news/articles/2026-12-24/nissan-credit-outlook-brightens-on-reported-honda-toyota-ties",
+   "quando": "2026-12-24T07:02:33+00:00",
+   "messaggio": 2059,
+   "riassunto": "Le prospettive di credito di Nissan Motor migliorano grazie alle voci di un potenziale accordo di partnership con i rivali nazionali Honda e Toyota. Gli analisti creditizi evidenziano che legami più stretti potrebbero alleviare le preoccupazioni sulla salute finanziaria della casa automobilistica in"
   }
  ],
  "feed_guasti": {},
- "feed_limitati": {
-  "Google News IT · tassazione rendite finanziarie": 1
- },
+ "feed_limitati": {},
  "offset_telegram": 146280066,
  "richieste_ia": {
   "2026-12-10": 33,
@@ -19895,13 +19945,13 @@
   "2026-12-20": 8,
   "2026-12-21": 20,
   "2026-12-22": 10,
-  "2026-12-23": 12
+  "2026-12-23": 13
  },
  "avviso_quota": "",
  "giri_senza_ia": 0,
  "avviso_ia": "2026-12-21",
  "giornata": {
-  "ora_notizie": "2026-12-23 20",
+  "ora_notizie": "2026-12-24 08",
   "chiusura": "2026-12-23",
   "apertura": "2026-12-24",
   "settimanale": "2026-W51"
