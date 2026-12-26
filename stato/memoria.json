@@ -9892,7 +9892,33 @@
   "efe2e6191ef58555": "2026-12-26T06:32:01+00:00",
   "f401493e8c3dcd0c": "2026-12-26T06:32:01+00:00",
   "ee5961422faac641": "2026-12-26T06:32:01+00:00",
-  "6597693c30a418fe": "2026-12-26T06:32:01+00:00"
+  "6597693c30a418fe": "2026-12-26T06:32:01+00:00",
+  "de16907c33321c74": "2026-12-26T07:02:48+00:00",
+  "9d4f47b068002bcc": "2026-12-26T07:02:48+00:00",
+  "88730ec671a265a0": "2026-12-26T07:02:48+00:00",
+  "9715b7bbe9682859": "2026-12-26T07:02:48+00:00",
+  "6835b2718a712961": "2026-12-26T07:02:48+00:00",
+  "8eafcba0161cf6a5": "2026-12-26T07:02:48+00:00",
+  "9d8d8aa6aeb3f145": "2026-12-26T07:02:48+00:00",
+  "94d7b3983214ee04": "2026-12-26T07:02:48+00:00",
+  "4257383d76d39e99": "2026-12-26T07:02:48+00:00",
+  "642e2ee0f2f3e091": "2026-12-26T07:02:48+00:00",
+  "2d2efaf39aca6025": "2026-12-26T07:02:48+00:00",
+  "2bae4cd9553883b9": "2026-12-26T07:02:48+00:00",
+  "98e4798fc8c1f745": "2026-12-26T07:02:48+00:00",
+  "f6e2ed8d580ff2d6": "2026-12-26T07:02:48+00:00",
+  "8df3ad0a94471ee3": "2026-12-26T07:02:48+00:00",
+  "58ed04354d6a7304": "2026-12-26T07:02:48+00:00",
+  "38b601b6fabf4bab": "2026-12-26T07:02:48+00:00",
+  "98d9c9aa15b75efb": "2026-12-26T07:02:48+00:00",
+  "4c4ede5922c1334f": "2026-12-26T07:02:48+00:00",
+  "9c1b60c8d02d78b4": "2026-12-26T07:02:48+00:00",
+  "dac678f562c94afc": "2026-12-26T07:02:48+00:00",
+  "7924044e15d7cfd1": "2026-12-26T07:02:48+00:00",
+  "2c7f5478d2907f53": "2026-12-26T07:02:48+00:00",
+  "186b9b850230642b": "2026-12-26T07:02:48+00:00",
+  "98686744741c8976": "2026-12-26T07:02:48+00:00",
+  "f00d1892c24ef0bc": "2026-12-26T07:02:48+00:00"
  },
  "inviate": [
   {
@@ -10607,93 +10633,6 @@
    "voti": {
     "a8dfe03fd20a": 1
    }
-  },
-  {
-   "id": "6256d5536e711417",
-   "titolo": "Fed Officials Signal More Rate Hikes in Succession; Governor Cook Says \"Two to Three More Would Be Appropriate\"",
-   "tema": "Fed",
-   "reparti": [
-    "Macroeconomia",
-    "Obbligazionario",
-    "Risk management"
-   ],
-   "impronta": [
-    "analysis",
-    "continuous",
-    "cook",
-    "financial",
-    "improvement",
-    "stability"
-   ],
-   "link": "https://www.federalreserve.gov/newsevents/speech/cook20261211a.htm",
-   "quando": "2026-12-12T06:32:28+00:00",
-   "riassunto": "La Federal Reserve prosegue con la sua linea restrittiva dopo il recente aumento dei tassi. Il governatore Lisa Cook ha dichiarato che saranno necessari altri due o tre rialzi dei tassi per domare un'inflazione che resta elevata. La banca centrale ha inoltre annunciato una conferenza sulla stabilità"
-  },
-  {
-   "id": "edbdf46865323c8a",
-   "titolo": "IMF Approves $1.2 Billion in Loans to Bolster Pakistan Finances",
-   "tema": "BCE",
-   "reparti": [
-    "Macroeconomia",
-    "Obbligazionario",
-    "Copertura"
-   ],
-   "impronta": [
-    "approves",
-    "billion",
-    "bolster",
-    "finances",
-    "imf",
-    "loans",
-    "pakistan"
-   ],
-   "link": "https://www.bloomberg.com/news/articles/2026-12-12/imf-approves-1-2-billion-in-loans-to-bolster-pakistan-finances",
-   "quando": "2026-12-12T06:32:28+00:00",
-   "riassunto": "La Banca del Giappone ha pubblicato i risultati della sua indagine sui salari, evidenziando una spinta verso aumenti retributivi robusti per il prossimo anno. I dati rafforzano le attese per un ulteriore inasprimento della politica monetaria giapponese, alimentando la volatilità sui mercati valutari"
-  },
-  {
-   "id": "0571b5685617a0a7",
-   "titolo": "Anthropic to join ​tech heavyweights in Nasdaq 100 on December 21",
-   "tema": "Borse, valutazioni e utili",
-   "reparti": [
-    "Azionario",
-    "Risk management"
-   ],
-   "impronta": [
-    "100",
-    "anthropic",
-    "december",
-    "heavyweights",
-    "join",
-    "nasdaq",
-    "tech"
-   ],
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNd05pdGF0ajNBM1RackVyYnR1cHFGSDZTaGRfdlBqWjQ1NGtVSWlYWlcwanpHY2xVYm1IRTVuNnFXb2EwbGlPdmtWeEVMbkp6SFF4UXE5QVd2NV9BSXBWSnl6b3pyOTZCMEJjOGRhUFdpREZtSW16bWt5WlV1a2NRODRyWTBmaGRVc05IRmcxYkpqTmFBUzRkbHpGRkRTT2JIU1NaT3RteFNqUHBEUlBNbGY4UGhkbDVLX3V6NV9R?oc=5",
-   "quando": "2026-12-12T06:32:28+00:00",
-   "riassunto": "La società di intelligenza artificiale Anthropic entrerà a far parte del paniere Nasdaq 100 a partire dal prossimo 21 dicembre. La notizia conferma il crescente peso delle aziende focalizzate sull'IA nei principali indici azionari statunitensi, attirando flussi significativi dai fondi passivi e ETF "
-  },
-  {
-   "id": "a883499a47b6b761",
-   "titolo": "China Orders State Firms to Back Property, Push Reforms",
-   "tema": "Cina ed economie emergenti",
-   "reparti": [
-    "Macroeconomia",
-    "Geopolitica",
-    "Azionario"
-   ],
-   "impronta": [
-    "back",
-    "china",
-    "firms",
-    "orders",
-    "property",
-    "push",
-    "reforms",
-    "state"
-   ],
-   "link": "https://www.bloomberg.com/news/articles/2026-12-12/china-orders-state-firms-to-back-property-push-reforms",
-   "quando": "2026-12-12T06:32:28+00:00",
-   "riassunto": "Il governo cinese ha esortato le proprie imprese statali a sostenere lo sviluppo di un nuovo modello per il settore immobiliare. L'iniziativa rientra in un più ampio pacchetto di riforme volto a rilanciare il comparto, duramente colpito da una lunga crisi del credito e da una domanda interna debole."
   },
   {
    "id": "e8c5f60b79097c70",
@@ -18037,9 +17976,7 @@
   }
  ],
  "feed_guasti": {},
- "feed_limitati": {
-  "Google News EN · emerging market currencies": 1
- },
+ "feed_limitati": {},
  "offset_telegram": 146280066,
  "richieste_ia": {
   "2026-12-12": 8,
@@ -18055,13 +17992,13 @@
   "2026-12-22": 10,
   "2026-12-23": 13,
   "2026-12-24": 6,
-  "2026-12-25": 4
+  "2026-12-25": 5
  },
  "avviso_quota": "",
  "giri_senza_ia": 0,
  "avviso_ia": "2026-12-21",
  "giornata": {
-  "ora_notizie": "2026-12-25 20",
+  "ora_notizie": "2026-12-26 08",
   "chiusura": "2026-12-25",
   "apertura": "2026-12-26",
   "settimanale": "2026-W51"
