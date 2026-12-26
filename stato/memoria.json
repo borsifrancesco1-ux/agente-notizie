@@ -9844,7 +9844,56 @@
   "13824b089ff83c6e": "2026-12-26T15:02:43+00:00",
   "f90b4ba0ccc8708e": "2026-12-26T15:02:43+00:00",
   "da6bef062cdff678": "2026-12-26T15:02:43+00:00",
-  "f46643e24ff5e27a": "2026-12-26T15:02:43+00:00"
+  "f46643e24ff5e27a": "2026-12-26T15:02:43+00:00",
+  "dcb128e8963a2b93": "2026-12-26T19:02:52+00:00",
+  "bc9fcee0ae2f1fe6": "2026-12-26T19:02:52+00:00",
+  "d141056b6fa1c948": "2026-12-26T19:02:52+00:00",
+  "aede747aabdae8aa": "2026-12-26T19:02:52+00:00",
+  "89394c7995bfffaf": "2026-12-26T19:02:52+00:00",
+  "96cd5c4477a5ec33": "2026-12-26T19:02:52+00:00",
+  "c5cb50b11ba49cb3": "2026-12-26T19:02:52+00:00",
+  "8895e8d3bb96e98e": "2026-12-26T19:02:52+00:00",
+  "219f7678c64ed94d": "2026-12-26T19:02:52+00:00",
+  "98ca32e280eb7740": "2026-12-26T19:02:52+00:00",
+  "d67e5d809ae92ad5": "2026-12-26T19:02:52+00:00",
+  "bfe7abe738dd52b7": "2026-12-26T19:02:52+00:00",
+  "82c78070c68eefe5": "2026-12-26T19:02:52+00:00",
+  "5e243d7f1ff50209": "2026-12-26T19:02:52+00:00",
+  "1062d616f97afc5c": "2026-12-26T19:02:52+00:00",
+  "fc489d0124f62d35": "2026-12-26T19:02:52+00:00",
+  "19efacabe6003416": "2026-12-26T19:02:52+00:00",
+  "dd5fb54a7a46dd48": "2026-12-26T19:02:52+00:00",
+  "fc35fec4c1d86080": "2026-12-26T19:02:52+00:00",
+  "44c6f158d7503619": "2026-12-26T19:02:52+00:00",
+  "94696630c0a755d3": "2026-12-26T19:02:52+00:00",
+  "0b5a3f7c06cbd231": "2026-12-26T19:02:52+00:00",
+  "081d403fab7b561c": "2026-12-26T19:02:52+00:00",
+  "e4ac75b52e2643f4": "2026-12-26T19:02:52+00:00",
+  "4700904c767d3f89": "2026-12-26T19:02:52+00:00",
+  "deff79e32ec18b67": "2026-12-26T19:02:52+00:00",
+  "18710ba6682337c4": "2026-12-26T19:02:52+00:00",
+  "15d8f573d0cb8e32": "2026-12-26T19:02:52+00:00",
+  "d548f923a8628094": "2026-12-26T19:02:52+00:00",
+  "c0ef0270f4f7c979": "2026-12-26T19:02:52+00:00",
+  "bb91f9c19b36288e": "2026-12-26T19:02:52+00:00",
+  "be9f57bba2052925": "2026-12-26T19:02:52+00:00",
+  "85e5542380837915": "2026-12-26T19:02:52+00:00",
+  "bc4f3a62bd52a834": "2026-12-26T19:02:52+00:00",
+  "fca99159ba1fa471": "2026-12-26T19:02:52+00:00",
+  "d59c66fd9c641a63": "2026-12-26T19:02:52+00:00",
+  "7215ee11c11d7e43": "2026-12-26T19:02:52+00:00",
+  "b3ac63c3c19cf00a": "2026-12-26T19:02:52+00:00",
+  "e7caf4480b1b850a": "2026-12-26T19:02:52+00:00",
+  "30cc68b501cb9f3e": "2026-12-26T19:02:52+00:00",
+  "2926864be082cf6b": "2026-12-26T19:02:52+00:00",
+  "211255b2cc931f92": "2026-12-26T19:02:52+00:00",
+  "afbb1fac5132ef8e": "2026-12-26T19:02:52+00:00",
+  "28a79048e39cac7d": "2026-12-26T19:02:52+00:00",
+  "8c2862359ef140d7": "2026-12-26T19:02:52+00:00",
+  "651f7deed9c62b9f": "2026-12-26T19:02:52+00:00",
+  "30dfd0968b8eac63": "2026-12-26T19:02:52+00:00",
+  "c6f845ce6cd88849": "2026-12-26T19:02:52+00:00",
+  "46487aeb11b40fb8": "2026-12-26T19:02:52+00:00"
  },
  "inviate": [
   {
@@ -17802,10 +17851,147 @@
    "quando": "2026-12-26T11:02:32+00:00",
    "messaggio": 2070,
    "riassunto": "Le analisi di mercato sui titoli di Stato italiani per il 2027 evidenziano rendimenti attesi inferiori alla soglia del 4% ma ancora considerati interessanti per gli investitori. Gli esperti sottolineano la necessità di monitorare con attenzione lo spread BTP-Bund in un contesto di transizione per la"
+  },
+  {
+   "id": "19efacabe6003416",
+   "titolo": "Russian LNG tankers race to reach EU ports ahead of Jan. 1 ban, Bloomberg reports",
+   "tema": "Energia e materie prime",
+   "reparti": [
+    "Geopolitica",
+    "Macroeconomia",
+    "Risk management"
+   ],
+   "impronta": [
+    "ahead",
+    "ban",
+    "bloomberg",
+    "jan",
+    "lng",
+    "ports",
+    "race",
+    "reach",
+    "reports",
+    "russian",
+    "tankers"
+   ],
+   "link": "https://www.investing.com/news/commodities-news/russian-lng-tankers-race-to-reach-eu-ports-ahead-of-jan-1-ban-bloomberg-reports-5104159",
+   "quando": "2026-12-26T19:02:53+00:00",
+   "messaggio": 2071,
+   "riassunto": "Numerose petroliere russe di GNL si stanno affrettando a raggiungere i porti dell'Unione Europea prima dell'entrata in vigore del divieto fissato per il primo gennaio. La corsa contro il tempo riflette la stretta sanzionatoria in arrivo e l'urgenza degli operatori di scaricare il carico. Questa dina"
+  },
+  {
+   "id": "081d403fab7b561c",
+   "titolo": "Renault warns Alpine A390 owners to stop driving over faulty rear-motor inverter",
+   "tema": "Altro",
+   "reparti": [
+    "Azionario",
+    "Risk management"
+   ],
+   "impronta": [
+    "a390",
+    "alpine",
+    "driving",
+    "faulty",
+    "inverter",
+    "motor",
+    "owners",
+    "rear",
+    "renault",
+    "stop",
+    "warns"
+   ],
+   "link": "https://www.investing.com/news/stock-market-news/renault-warns-alpine-a390-owners-to-stop-driving-over-faulty-rearmotor-inverter-5104155",
+   "quando": "2026-12-26T19:02:53+00:00",
+   "messaggio": 2071,
+   "riassunto": "Il gruppo Renault ha emesso un avvertimento urgente ai proprietari del modello Alpine A390 ordinando di sospendere la guida a causa di un difetto critico nell'invertitore del motore posteriore. Il problema tecnico rischia di compromettere la sicurezza dei veicoli e impone interventi di riparazione s"
+  },
+  {
+   "id": "18710ba6682337c4",
+   "titolo": "Every Canada Rate Move ‘Is Live,’ Macklem Tells Globe and Mail",
+   "tema": "BCE",
+   "reparti": [
+    "Macroeconomia",
+    "Obbligazionario"
+   ],
+   "impronta": [
+    "canada",
+    "every",
+    "globe",
+    "live",
+    "macklem",
+    "mail",
+    "move",
+    "rate",
+    "tells"
+   ],
+   "link": "https://www.bloomberg.com/news/articles/2026-12-26/every-canada-rate-move-is-live-macklem-tells-globe-and-mail",
+   "quando": "2026-12-26T19:02:53+00:00",
+   "messaggio": 2071,
+   "riassunto": "Il governatore della Banca del Canada, Tiff Macklem, ha dichiarato che ogni futura decisione sui tassi di interesse rimane interamente aperta. I responsabili della politica monetaria devono essere pronti a reagire rapidamente per mantenere l'inflazione sotto controllo in un contesto macroeconomico c"
+  },
+  {
+   "id": "b3ac63c3c19cf00a",
+   "titolo": "South Korea Sees First Investment-Grade Defaults in 12 Years as Credit Upgrades Mask Short-Term Funding Warnings",
+   "tema": "Obbligazioni societarie e default",
+   "reparti": [
+    "Obbligazionario",
+    "Risk management"
+   ],
+   "impronta": [
+    "credit",
+    "defaults",
+    "first",
+    "funding",
+    "grade",
+    "investment",
+    "korea",
+    "mask",
+    "sees",
+    "short",
+    "south",
+    "term",
+    "upgrades",
+    "warnings",
+    "years"
+   ],
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9sRG9DeGNsU1VHZURSZ0loZk93MFZvRXA0NkJ6Z2pRZlM5ZWhCRkRHbWo3cU1qRW4xeF9NbG8tT2tBNHp5V1dQNU1VdzFCc2ZpT3BOU0pKeVlNVFR0TTk0OVJsRkw0UkJiaEpMNTNrbjhOVFdIMHc?oc=5",
+   "quando": "2026-12-26T19:02:53+00:00",
+   "messaggio": 2071,
+   "riassunto": "La Corea del Sud ha registrato i suoi primi default su obbligazioni con rating investment-grade degli ultimi dodici anni. L'evento evidenzia come le tensioni sulla liquidità a breve termine e il deterioramento del credito possano emergere inaspettatamente nonostante le valutazioni complessive positi"
+  },
+  {
+   "id": "e7caf4480b1b850a",
+   "titolo": "The U.S. Dollar's 8-Week Winning Streak Just Ended. Its Best Year Since 2022 Is Still Within Reach.",
+   "tema": "Cambi e costo della copertura",
+   "reparti": [
+    "Copertura",
+    "Macroeconomia"
+   ],
+   "impronta": [
+    "2022",
+    "best",
+    "dollar",
+    "ended",
+    "just",
+    "reach",
+    "since",
+    "still",
+    "streak",
+    "week",
+    "winning",
+    "within",
+    "year"
+   ],
+   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOLTZ2VFNLWnd4MDZJQVVoYjV0TFl6dXlJTGRBNXk1Z1VDcEFIcFI0NXhWNl9VTVFlSDFxOEMyaXlQYWJIZDJ2TmFQck9JZVJ3UGwwazROYU14WDd6N3VJWDd5SmJuOExVSDFHa1pxUGF5dnZkZFdxT0cteTlYRk5LUEV5N2l3Y0JBSDI2cXhwSWlKTDctVlU5ZXFrcnB1V1dIemotX0NiOUhlaUo3SlVJeDZLMTdVZkE4UTlhSkt2ZnpRbTQ1UGg1bEt5ODllam9tNURJQ3JR?oc=5",
+   "quando": "2026-12-26T19:02:53+00:00",
+   "messaggio": 2071,
+   "riassunto": "La prolungata striscia di rialzi settimanali del dollaro statunitense si è ufficialmente interrotta dopo otto settimane consecutive di guadagni. Nonostante questa battuta d'arresto temporanea, la divisa americana rimane saldamente in corsa per registrare il suo anno migliore dal 2022. Gli analisti c"
   }
  ],
  "feed_guasti": {},
- "feed_limitati": {},
+ "feed_limitati": {
+  "Google News EN · geopolitical risk markets": 1
+ },
  "offset_telegram": 146280066,
  "richieste_ia": {
   "2026-12-12": 8,
@@ -17822,13 +18008,13 @@
   "2026-12-23": 13,
   "2026-12-24": 6,
   "2026-12-25": 5,
-  "2026-12-26": 2
+  "2026-12-26": 4
  },
  "avviso_quota": "",
  "giri_senza_ia": 0,
  "avviso_ia": "2026-12-21",
  "giornata": {
-  "ora_notizie": "2026-12-26 16",
+  "ora_notizie": "2026-12-26 20",
   "chiusura": "2026-12-25",
   "apertura": "2026-12-26",
   "settimanale": "2026-W51"
