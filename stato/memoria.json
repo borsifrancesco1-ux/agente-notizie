@@ -1,35 +1,5 @@
 {
  "valutate": {
-  "32c30e8a5d1691d8": "2026-12-12T07:02:49+00:00",
-  "e8c5f60b79097c70": "2026-12-12T07:02:49+00:00",
-  "e2fc82202f1535a0": "2026-12-12T07:02:49+00:00",
-  "3100ae5cee7d1c8d": "2026-12-12T07:02:49+00:00",
-  "ac04726b12c0b6a0": "2026-12-12T07:02:49+00:00",
-  "251cec3ab39fbe6d": "2026-12-12T07:02:49+00:00",
-  "11b82a618eac51ef": "2026-12-12T07:02:49+00:00",
-  "fe2091da462856d7": "2026-12-12T07:02:49+00:00",
-  "c95b85265e49fc6b": "2026-12-12T07:02:49+00:00",
-  "aed143ac5b7b2c01": "2026-12-12T07:02:49+00:00",
-  "74b604278c936363": "2026-12-12T07:02:49+00:00",
-  "e1cf95dbf2379547": "2026-12-12T07:02:49+00:00",
-  "e0bcece88726b56e": "2026-12-12T07:02:49+00:00",
-  "b7559afb2e340357": "2026-12-12T07:02:49+00:00",
-  "fc49fe374d54590a": "2026-12-12T07:02:49+00:00",
-  "bd16e29a416f0ea0": "2026-12-12T07:02:49+00:00",
-  "5a17a0a5c7c8f8fc": "2026-12-12T07:02:49+00:00",
-  "352acd1ef1c779c0": "2026-12-12T07:02:49+00:00",
-  "10632b2de19b1299": "2026-12-12T07:02:49+00:00",
-  "a31ba76f09ec6445": "2026-12-12T07:02:49+00:00",
-  "c921d12e170e3a46": "2026-12-12T07:02:49+00:00",
-  "1d809cd0e0fc1459": "2026-12-12T07:02:49+00:00",
-  "19fe4dc5be4770bd": "2026-12-12T07:02:49+00:00",
-  "31a67edd292cf74c": "2026-12-12T07:02:49+00:00",
-  "ced3e307c563ce5e": "2026-12-12T07:02:49+00:00",
-  "21be269f2dc250a4": "2026-12-12T07:02:49+00:00",
-  "f0a9e3268e961c1e": "2026-12-12T07:02:49+00:00",
-  "cea2f02f54c251ac": "2026-12-12T07:02:49+00:00",
-  "15075fe3b0024e89": "2026-12-12T07:02:49+00:00",
-  "6c75afaea641a6d9": "2026-12-12T07:02:49+00:00",
   "ed3e7c88cb68a892": "2026-12-12T11:03:12+00:00",
   "c74d5c1dee2c4f27": "2026-12-12T11:03:12+00:00",
   "807550a87d231e75": "2026-12-12T11:03:12+00:00",
@@ -10633,31 +10603,6 @@
    "voti": {
     "a8dfe03fd20a": 1
    }
-  },
-  {
-   "id": "e8c5f60b79097c70",
-   "titolo": "Iran war threatens Gulf shipping as Tehran tightens Hormuz restrictions",
-   "tema": "Geopolitica e commercio internazionale",
-   "reparti": [
-    "Geopolitica",
-    "Risk management",
-    "Macroeconomia"
-   ],
-   "impronta": [
-    "gulf",
-    "hormuz",
-    "iran",
-    "restrictions",
-    "shipping",
-    "tehran",
-    "threatens",
-    "tightens",
-    "war"
-   ],
-   "link": "https://www.investing.com/news/economy-news/iran-war-threatens-gulf-shipping-as-tehran-tightens-hormuz-restrictions-5083324",
-   "quando": "2026-12-12T07:02:50+00:00",
-   "messaggio": 1982,
-   "riassunto": "Le tensioni geopolitiche nel Golfo aumentano drasticamente mentre Teheran introduce nuove restrizioni nel strategico Stretto di Hormuz. La minaccia alle rotte di navigazione e commerciali riaccende i timori per le catene di approvvigionamento energetico globale. La reazione dei mercati si concentra "
   },
   {
    "id": "e5a3afa243f61df8",
