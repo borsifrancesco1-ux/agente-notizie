@@ -9298,7 +9298,36 @@
   "09b4a2d79a43ab08": "2026-12-30T06:33:30+00:00",
   "97e00b34dbc5a357": "2026-12-30T06:33:30+00:00",
   "346242287b86cd07": "2026-12-30T06:33:30+00:00",
-  "1b804dbde0ca34a6": "2026-12-30T06:33:30+00:00"
+  "1b804dbde0ca34a6": "2026-12-30T06:33:30+00:00",
+  "7727f48f93826058": "2026-12-30T07:03:02+00:00",
+  "3cb7518e3aa7a8f3": "2026-12-30T07:03:02+00:00",
+  "edca557d3f5e55c0": "2026-12-30T07:03:02+00:00",
+  "ae7e8b245b8de946": "2026-12-30T07:03:02+00:00",
+  "82526ff490b458a7": "2026-12-30T07:03:02+00:00",
+  "d9342fdc664cbeda": "2026-12-30T07:03:02+00:00",
+  "5bcb460a7a4feb52": "2026-12-30T07:03:02+00:00",
+  "3a0ac53cf7e6b518": "2026-12-30T07:03:02+00:00",
+  "793bbcd0496e345f": "2026-12-30T07:03:02+00:00",
+  "5b0e1ede995ee732": "2026-12-30T07:03:02+00:00",
+  "91776f6d163bc09e": "2026-12-30T07:03:02+00:00",
+  "a3eb206ef3eec755": "2026-12-30T07:03:02+00:00",
+  "6c072b7e956731c7": "2026-12-30T07:03:02+00:00",
+  "ba977b38b8cb671c": "2026-12-30T07:03:02+00:00",
+  "df993353c87c1c8d": "2026-12-30T07:03:02+00:00",
+  "261fb1c5cf97d83e": "2026-12-30T07:03:02+00:00",
+  "cc002f3e805f395a": "2026-12-30T07:03:02+00:00",
+  "ed45bb86159fb2ab": "2026-12-30T07:03:02+00:00",
+  "9313f0636bc64c50": "2026-12-30T07:03:02+00:00",
+  "bf6fd982b6165693": "2026-12-30T07:03:02+00:00",
+  "7838f950f20a99d9": "2026-12-30T07:03:02+00:00",
+  "6e35428a3b0716a7": "2026-12-30T07:03:02+00:00",
+  "41272b781e75f8a9": "2026-12-30T07:03:02+00:00",
+  "cc255d21cf55b425": "2026-12-30T07:03:02+00:00",
+  "da364e51e21746a8": "2026-12-30T07:03:02+00:00",
+  "d7cb9b625bd9a8db": "2026-12-30T07:03:02+00:00",
+  "b71a1410d9c38b33": "2026-12-30T07:03:02+00:00",
+  "9d77b33cfa88739d": "2026-12-30T07:03:02+00:00",
+  "904025a3f9356cd8": "2026-12-30T07:03:02+00:00"
  },
  "inviate": [
   {
@@ -17174,10 +17203,86 @@
    "link": "https://www.ft.com/content/ff4d3c82-e08a-4ffb-958d-26a6047f9a55?syn-25a6b1a6=1",
    "quando": "2026-12-30T06:33:36+00:00",
    "riassunto": "Gli investimenti in conto capitale dei cinque colossi tecnologici (Amazon, Alphabet, Meta, Microsoft e Oracle) sono stimati a ben 1.200 miliardi di dollari nel 2027, superando per la prima volta i flussi di cassa operativi combinati. Questa spesa record eserciterà una forte pressione sul mercato obb"
+  },
+  {
+   "id": "3cb7518e3aa7a8f3",
+   "titolo": "Dollar near 22-month high before Fed minutes; yen firms in thin trade",
+   "tema": "Cambi e costo della copertura",
+   "reparti": [
+    "Copertura",
+    "Macroeconomia"
+   ],
+   "impronta": [
+    "await",
+    "fed",
+    "gains",
+    "ground",
+    "grow",
+    "intervention",
+    "japanese",
+    "minutes",
+    "risks",
+    "traders",
+    "yen"
+   ],
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQZlRqVHZhM1c4OWROaHkxSDVWOHcyQUNabGdKSWxtU0RGbzNpMy1DQzZiOXhtanpacWtJN3NlclJRTF85SE9JNUlLVHZfMko3M1JlNzdLa3k1TGNiNFAzZXZuaU9JRk9paFVVdlN1MFRic0lJdUpqWVFYZHc4QnFuWnhXTWc4c05RZVdSbi1nSG9vQklXRVBvM3dWUXpkdUw4OV9VV2kyZXp0dHlVZUc5eHZFcV9CVTZycDY5VkJR?oc=5",
+   "quando": "2026-12-30T07:03:03+00:00",
+   "messaggio": 2092,
+   "riassunto": "Il Dollar Index si conferma vicino ai massimi degli ultimi ventidue mesi in attesa della pubblicazione dei verbali del FOMC. Lo yen giapponese mostra segnali di rafforzamento in scambi sottili, mentre crescono i rischi di un intervento sul mercato dei cambi per sostenere la valuta nipponica."
+  },
+  {
+   "id": "5bcb460a7a4feb52",
+   "titolo": "Bitcoin slips as Treasury yields top 5%, ETF outflows return",
+   "tema": "Curva dei rendimenti",
+   "reparti": [
+    "Obbligazionario",
+    "Risk management"
+   ],
+   "impronta": [
+    "bitcoin",
+    "etf",
+    "outflows",
+    "return",
+    "slips",
+    "top",
+    "treasury",
+    "yields"
+   ],
+   "link": "https://www.investing.com/news/cryptocurrency-news/bitcoin-slips-as-treasury-yields-top-5-etf-outflows-return-5107108",
+   "quando": "2026-12-30T07:03:03+00:00",
+   "messaggio": 2092,
+   "riassunto": "Il Bitcoin arretra mentre i rendimenti dei titoli di Stato americani a dieci anni superano la soglia critica del 5%. Il movimento al rialzo dei tassi si accompagna al ritorno dei deflussi netti dagli ETF dedicati, evidenziando una crescente pressione di liquidità sui mercati globali."
+  },
+  {
+   "id": "df993353c87c1c8d",
+   "titolo": "Top India State Refiners Shift All Dollar Buying to Open Market",
+   "tema": "Energia e materie prime",
+   "reparti": [
+    "Copertura",
+    "Macroeconomia"
+   ],
+   "impronta": [
+    "all",
+    "buying",
+    "dollar",
+    "india",
+    "market",
+    "open",
+    "refiners",
+    "shift",
+    "state",
+    "top"
+   ],
+   "link": "https://www.bloomberg.com/news/articles/2026-12-30/top-india-state-refiners-shift-all-dollar-buying-to-open-market",
+   "quando": "2026-12-30T07:03:03+00:00",
+   "messaggio": 2092,
+   "riassunto": "I due principali gruppi di raffinazione statali indiani, Indian Oil Corp. e Bharat Petroleum Corp., hanno spostato interamente l'acquisto di dollari necessari per le importazioni di greggio sul mercato aperto. La decisione potrebbe aumentare la pressione sulla domanda di valuta statunitense e sulle "
   }
  ],
  "feed_guasti": {},
- "feed_limitati": {},
+ "feed_limitati": {
+  "Google News EN · FOMC Fed rates": 1
+ },
  "offset_telegram": 146280066,
  "richieste_ia": {
   "2026-12-16": 15,
@@ -17193,13 +17298,13 @@
   "2026-12-26": 6,
   "2026-12-27": 9,
   "2026-12-28": 5,
-  "2026-12-29": 13
+  "2026-12-29": 14
  },
  "avviso_quota": "",
  "giri_senza_ia": 0,
  "avviso_ia": "2026-12-21",
  "giornata": {
-  "ora_notizie": "2026-12-29 20",
+  "ora_notizie": "2026-12-30 08",
   "chiusura": "2026-12-29",
   "apertura": "2026-12-30",
   "settimanale": "2026-W52"
