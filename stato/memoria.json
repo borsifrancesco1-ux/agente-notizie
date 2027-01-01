@@ -8704,77 +8704,6 @@
  },
  "inviate": [
   {
-   "id": "dcb30d4336fcefa8",
-   "titolo": "Nicușor Dan welcomes S&P’s decision to maintain Romania’s rating / “This is not a time to relax”",
-   "tema": "Rating e merito di credito",
-   "reparti": [
-    "Obbligazionario",
-    "Risk management"
-   ],
-   "impronta": [
-    "bolojan",
-    "dan",
-    "moment",
-    "nicusor",
-    "rating",
-    "relax",
-    "warn"
-   ],
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQcEhoSnpOWDAzbVZZSmFxYzlaT0FDTzYyeHVLWEJKbFlaYWlWRWo4NkpLaTdTdWZjYkwzeUFzRkEtd2UtUVRTX2pLdm1LMjBaZGZ6NGlfSENMUmw3bGpGTHlfU1R0WndEb3NxYUVzNmswNkdHVHJvRDJpVy02anpzNGh5NUUzR0tmZzh4XzdCcGxtRmFObWt3aktTT3R3d9IBowFBVV95cUxOZnpuZkdFZjYwSFZ5dGs1bHVJWlVaV1d0V1A0VWVpdnhwUkxVdGtxUlNtNDkwMDRMbElESFMtekZCN3FneWVPbVFSTHk4OTlFcnJibERwWWxOWkJvVFlhaFhZVXk1Z1Fmd1AtQ0x0YUFkWWFtSFZ5U1MwNG85YmItRm9JWWtaUHFaOWtIU19BdjJzd09Udl9RWjJmeEQxQ19wWklN?oc=5",
-   "quando": "2026-10-03T12:25:17+00:00",
-   "voti": {
-    "a945f4701b6d": 1
-   }
-  },
-  {
-   "id": "2eed2b7ce43eb7e9",
-   "titolo": "Wall Street Forecast: DJIA rises on hawkish Fed expectations & rising yields",
-   "tema": "Borse, valutazioni e utili",
-   "reparti": [
-    "Azionario",
-    "Macroeconomia"
-   ],
-   "impronta": [
-    "djia",
-    "expectations",
-    "fed",
-    "forecast",
-    "hawkish",
-    "rises",
-    "rising",
-    "street",
-    "wall",
-    "yields"
-   ],
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQNVBRdUpMTUVwaklwMHRPcGpWZXBUMFFzcjNsNzV4azF1aXRQNFJyWUhQQkVwWDJkNFpOR2hIZGU1MUpLUXgzek1kbDh5MndJTWhJMlhHZEpBZS1SUnFab1hqTlVSWmNsNFJSbUFRemNfNEpFTElaTnJkendYQk1Id2hkc1NmZzNzVENmRmtjekRvVmx5X2k5UVI3Rk5TVmQxdkZBbGFYNVhRYWlaWUpzTm5rcGlKMFVOWUlMZHBxWk8zRWc?oc=5",
-   "quando": "2026-10-03T12:25:17+00:00",
-   "voti": {
-    "a945f4701b6d": 1
-   }
-  },
-  {
-   "id": "a99067dcb0ede476",
-   "titolo": "Giorgetti, Pil verso l’1%, risposta alla critiche",
-   "tema": "Debito pubblico e spread BTP-Bund",
-   "reparti": [
-    "Macroeconomia",
-    "Obbligazionario",
-    "Risk management"
-   ],
-   "impronta": [
-    "critiche",
-    "giorgetti",
-    "pil",
-    "risposta",
-    "verso"
-   ],
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFByM0NRNzhvb21vajhzdGRpS2F0aXdzVUlKV05GUWNLUlJlNWQ0MU1SSHROSTd3a1NKc3VfVHBiR09JZlMta25Rbmt0STZqR3gycVBLeF81QWtUUjA?oc=5",
-   "quando": "2026-10-03T12:25:18+00:00",
-   "voti": {
-    "a945f4701b6d": 1
-   }
-  },
-  {
    "id": "8e03135ec142b3f2",
    "titolo": "What Is an Earnings Yield and How Does It Compare With Treasury Yields?",
    "tema": "Borse, valutazioni e utili",
@@ -16630,7 +16559,7 @@
    "valore": 4.3
   },
   "Tasso Fed (limite superiore)": {
-   "periodo": "2026-12-31",
+   "periodo": "2027-01-01",
    "valore": 4.25
   },
   "Tasso BCE sui depositi": {
