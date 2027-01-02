@@ -1,36 +1,5 @@
 {
  "valutate": {
-  "3825c9b901c6c223": "2026-12-19T07:02:34+00:00",
-  "c3a5394b1b817c57": "2026-12-19T07:02:34+00:00",
-  "e9c3059b08f92e69": "2026-12-19T07:02:34+00:00",
-  "920df2fa8f2b515d": "2026-12-19T07:02:34+00:00",
-  "fbb6e6b8b188a584": "2026-12-19T07:02:34+00:00",
-  "cba448b2c87a0f7d": "2026-12-19T07:02:34+00:00",
-  "e0a7c622bcb66fd3": "2026-12-19T07:02:34+00:00",
-  "e85faf9c92614823": "2026-12-19T07:02:34+00:00",
-  "e2ccf4af7f328457": "2026-12-19T07:02:34+00:00",
-  "71d8409a805cf0f0": "2026-12-19T07:02:34+00:00",
-  "eae73182cc68b093": "2026-12-19T07:02:34+00:00",
-  "4774c4ec3f58b48f": "2026-12-19T07:02:34+00:00",
-  "d11f733ef12413dd": "2026-12-19T07:02:34+00:00",
-  "5b0dda081f43bd39": "2026-12-19T07:02:34+00:00",
-  "d14c055ca05e638f": "2026-12-19T07:02:34+00:00",
-  "72d1215fbb4f6df2": "2026-12-19T07:02:34+00:00",
-  "c356d4bd152ca300": "2026-12-19T07:02:34+00:00",
-  "52ead36f0f5dc48f": "2026-12-19T07:02:34+00:00",
-  "b0b7803a8bb99289": "2026-12-19T07:02:34+00:00",
-  "b11caf89c4e96625": "2026-12-19T07:02:34+00:00",
-  "60bfd1291e7c70af": "2026-12-19T07:02:34+00:00",
-  "ad23229b079a014b": "2026-12-19T07:02:34+00:00",
-  "533e3e3488dade45": "2026-12-19T07:02:34+00:00",
-  "43f1b81f2d4a9ad5": "2026-12-19T07:02:34+00:00",
-  "15adc865f3761cb3": "2026-12-19T07:02:34+00:00",
-  "125e9e9f25af4040": "2026-12-19T07:02:34+00:00",
-  "166e482d2326b109": "2026-12-19T07:02:34+00:00",
-  "6ba0e1f3c7906b99": "2026-12-19T07:02:34+00:00",
-  "5de7af11236feac2": "2026-12-19T07:02:34+00:00",
-  "04e7a71888e4a1f2": "2026-12-19T07:02:34+00:00",
-  "f884ad4556780745": "2026-12-19T07:02:34+00:00",
   "8c988730f7b858f0": "2026-12-19T11:02:47+00:00",
   "444d71bda3a14f69": "2026-12-19T11:02:47+00:00",
   "e9fe7bc7b77dbef2": "2026-12-19T11:02:47+00:00",
@@ -8389,7 +8358,27 @@
   "4e9f716bb5619db8": "2027-01-02T06:32:41+00:00",
   "175c43e9c68e1bd7": "2027-01-02T06:32:41+00:00",
   "b1cc777120f5e044": "2027-01-02T06:32:41+00:00",
-  "58fe2e4457b09e06": "2027-01-02T06:32:41+00:00"
+  "58fe2e4457b09e06": "2027-01-02T06:32:41+00:00",
+  "91b8f3ffdcd50913": "2027-01-02T07:02:43+00:00",
+  "0e6db29b6cb90a09": "2027-01-02T07:02:43+00:00",
+  "8c3091046919605e": "2027-01-02T07:02:43+00:00",
+  "40bfdd59b183478e": "2027-01-02T07:02:43+00:00",
+  "c3f306b3c2f6c55e": "2027-01-02T07:02:43+00:00",
+  "9d33709549fecf5b": "2027-01-02T07:02:43+00:00",
+  "ce837bf11e6bdfd0": "2027-01-02T07:02:43+00:00",
+  "75561e4938290db8": "2027-01-02T07:02:43+00:00",
+  "bc7c9a9894988b92": "2027-01-02T07:02:43+00:00",
+  "bfcf4bd7bab2c6f2": "2027-01-02T07:02:43+00:00",
+  "d2fb79e1b6b7974c": "2027-01-02T07:02:43+00:00",
+  "c3e6632d9e813db6": "2027-01-02T07:02:43+00:00",
+  "2153aea51e96b6a0": "2027-01-02T07:02:43+00:00",
+  "c7bc1c762bf1d761": "2027-01-02T07:02:43+00:00",
+  "f3dafb2ebbdac8b1": "2027-01-02T07:02:43+00:00",
+  "005a0ff5516010aa": "2027-01-02T07:02:43+00:00",
+  "3bc27ea158be6339": "2027-01-02T07:02:43+00:00",
+  "a577b059fd89cb36": "2027-01-02T07:02:43+00:00",
+  "3fee03b13aff5a28": "2027-01-02T07:02:43+00:00",
+  "e793f7b551eab0ec": "2027-01-02T07:02:43+00:00"
  },
  "inviate": [
   {
@@ -8821,31 +8810,6 @@
    "voti": {
     "a8dfe03fd20a": 1
    }
-  },
-  {
-   "id": "ad23229b079a014b",
-   "titolo": "Stocks jump more than 1%; yen briefly strengthens after BOJ hike",
-   "tema": "Cambi e costo della copertura",
-   "reparti": [
-    "Macroeconomia",
-    "Copertura",
-    "Azionario"
-   ],
-   "impronta": [
-    "boj",
-    "briefly",
-    "hike",
-    "jump",
-    "more",
-    "stocks",
-    "strengthens",
-    "than",
-    "yen"
-   ],
-   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNVkJ2VEtVdUEtSGdDbVlGZUxGRzh6WDdYSzQyVmk3OEc2ekxQRV9aMkJnUjFZM1A1NUxLZXFMYjlpLVpfaHNOb1U5cFpiNHQ1R3VTTEtTajhzdkVKUWVrWjIzU0NvSnJuZXBzM0hNUGdlTFVzd1IzZFZ3NGZ4UmN4QTFqUVdZaElfOFBJT203S3hiakJobWdCdnBlQUlSZ21JWTF1MEt4WFJwY1p5U3dSZm5LeWpIRy1wUk1XMjVfYUoyUG15TVhnV0Z6YlZ3aWpzRENQZ2VB0gHbAUFVX3lxTE1iNm1PUk1KQVpmRExXVFdzaGUxNmh0Z3pzdGFQd0NRZ1ZaQURHbGV1eEVjV3p6NjNHOHBvRDEzX3R6cGd3RUpBRm1qb2hwLW96UFY5SGRxSnNGbE9WRVVuMnpMU3FOM0ZDUm1ral9SNmktMHNkSmtoQWt0Y1R1M0c3U2dXUjc4MkN1RHV0c0JSSTd5bEd1NmV4SGtoYWdWMVhHT25FRnRBbm0xVTl5OUkyTzZYRGI4ZWlIYl9lS2FJaUg2WmljWW5lcEJzVWphR093LXZkaC1Wa01WSQ?oc=5",
-   "quando": "2026-12-19T07:02:34+00:00",
-   "messaggio": 2025,
-   "riassunto": "Le borse asiatiche e globali hanno registrato rialzi superiori all'1% in seguito alla decisione della Bank of Japan di aumentare i tassi di riferimento. Nel contempo, lo yen ha mostrato un breve rafforzamento temporaneo sulla scia della stretta monetaria. Gli operatori valutano le implicazioni dei m"
   },
   {
    "id": "97bdfd48107d6d57",
@@ -15998,6 +15962,54 @@
    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPUGkxZzlfdE9kQkx0d01taGduM05ZVU9vS1M3QkloeldPVGVUNmNPMjd5VTR1LVd4ZVFUS2NtajFENnV6YXFUcXdYT1FFV000bmFiRGx1MlJJRFZFc3FJejg4SHRpdjhiVmxkVGtqcUpGUkNERlExSlNfcDFaVmlJZU92Y3JyUWpiTTZtODlVRW9Ed1RFQy1VUjFzanEtZnpPYXBIWWE3dEpZSmJ5VGtKN3NjczJPVFhQMEE?oc=5",
    "quando": "2027-01-02T06:32:51+00:00",
    "riassunto": "Gli Stati Uniti hanno formalizzato nuove e più stringenti restrizioni all'accesso della Cina ai semiconduttori avanzati per l'intelligenza artificiale, sulla scia delle precedenti vicende legate a Nvidia. La mossa rischia di esacerbare ulteriormente le tensioni commerciali tra le due superpotenze te"
+  },
+  {
+   "id": "91b8f3ffdcd50913",
+   "titolo": "Watch: Moment strikes hit Iran, sending clouds of smoke into sky",
+   "tema": "Geopolitica e commercio internazionale",
+   "reparti": [
+    "Geopolitica",
+    "Risk management",
+    "Macroeconomia"
+   ],
+   "impronta": [
+    "clouds",
+    "hit",
+    "iran",
+    "moment",
+    "sending",
+    "sky",
+    "smoke",
+    "strikes",
+    "watch"
+   ],
+   "link": "https://www.bbc.co.uk/news/videos/cw622nvrj0r2o?at_medium=RSS&at_campaign=rss",
+   "quando": "2027-01-02T07:02:43+00:00",
+   "messaggio": 2110,
+   "riassunto": "Gli Stati Uniti e Israele hanno intensificato i raid missilistici e con droni contro l'Iran, provocando reazioni regionali tra cui l'intercettazione di sette missili da parte dell'Arabia Saudita. L'intelligence statunitense segnala inoltre un'accelerazione iraniana nello sviluppo di armi chimiche, a"
+  },
+  {
+   "id": "bc7c9a9894988b92",
+   "titolo": "Peter Hargreaves’ Blue Whale fund to reduce Nvidia holding",
+   "tema": "Concentrazione dei grandi titoli tecnologici",
+   "reparti": [
+    "Azionario",
+    "Risk management"
+   ],
+   "impronta": [
+    "blue",
+    "fund",
+    "hargreaves",
+    "holding",
+    "nvidia",
+    "peter",
+    "reduce",
+    "whale"
+   ],
+   "link": "https://www.ft.com/content/6b43b126-0350-429c-9fa6-9a0aaa8ca6d7?syn-25a6b1a6=1",
+   "quando": "2027-01-02T07:02:43+00:00",
+   "messaggio": 2110,
+   "riassunto": "Il noto fondo britannico Blue Whale ha deciso di ridurre la propria partecipazione in Nvidia a causa delle crescenti incertezze sulle future performance finanziarie del colosso dei semiconduttori. La mossa riflette i timori degli investitori istituzionali riguardo alla sostenibilità delle valutazion"
   }
  ],
  "feed_guasti": {},
@@ -16017,13 +16029,13 @@
   "2026-12-29": 14,
   "2026-12-30": 7,
   "2026-12-31": 7,
-  "2027-01-01": 4
+  "2027-01-01": 5
  },
  "avviso_quota": "",
  "giri_senza_ia": 0,
  "avviso_ia": "2026-12-21",
  "giornata": {
-  "ora_notizie": "2027-01-01 20",
+  "ora_notizie": "2027-01-02 08",
   "chiusura": "2027-01-01",
   "apertura": "2027-01-02",
   "settimanale": "2026-W52"
